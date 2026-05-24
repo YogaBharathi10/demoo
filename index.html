@@ -1,0 +1,1968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>HYTRIX – Premium Digital Agency</title>
+<meta name="description" content="HYTRIX is a premium digital agency specializing in branding, web development, UI/UX design, and digital marketing. We craft experiences that convert." />
+<meta name="keywords" content="digital agency, web design, branding, UI UX, development, marketing" />
+<meta property="og:title" content="HYTRIX – Premium Digital Agency" />
+<meta property="og:description" content="We craft bold digital experiences that convert." />
+<meta property="og:type" content="website" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236c63ff'/%3E%3Cstop offset='100%25' stop-color='%23ff6b6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23080a0f'/%3E%3Crect width='64' height='64' rx='14' fill='url(%23bg)' opacity='0.15'/%3E%3Ctext x='32' y='22' font-family='Georgia%2C serif' font-size='13' font-weight='900' fill='%23f0f2f8' text-anchor='middle' letter-spacing='-0.5'%3EHY%3C/text%3E%3Ctext x='32' y='36' font-family='Georgia%2C serif' font-size='13' font-weight='900' fill='%23e8ff00' text-anchor='middle' letter-spacing='-0.5'%3ETR%3C/text%3E%3Ctext x='32' y='50' font-family='Georgia%2C serif' font-size='13' font-weight='900' fill='%23f0f2f8' text-anchor='middle' letter-spacing='-0.5'%3EIX%3C/text%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236c63ff'/%3E%3Cstop offset='100%25' stop-color='%23ff6b6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='40' fill='%23080a0f'/%3E%3Crect width='180' height='180' rx='40' fill='url(%23bg)' opacity='0.2'/%3E%3Ctext x='90' y='62' font-family='Georgia%2C serif' font-size='38' font-weight='900' fill='%23f0f2f8' text-anchor='middle' letter-spacing='-1'%3EHY%3C/text%3E%3Ctext x='90' y='104' font-family='Georgia%2C serif' font-size='38' font-weight='900' fill='%23e8ff00' text-anchor='middle' letter-spacing='-1'%3ETR%3C/text%3E%3Ctext x='90' y='146' font-family='Georgia%2C serif' font-size='38' font-weight='900' fill='%23f0f2f8' text-anchor='middle' letter-spacing='-1'%3EIX%3C/text%3E%3C/svg%3E" />
+<meta name="theme-color" content="#080a0f" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+--bg:#080a0f;
+--bg2:#0d1018;
+--bg3:#111520;
+--surface:rgba(255,255,255,0.04);
+--surface2:rgba(255,255,255,0.07);
+--border:rgba(255,255,255,0.08);
+--border2:rgba(255,255,255,0.14);
+--text:#f0f2f8;
+--text2:#8b90a8;
+--text3:#555b72;
+--accent:#6c63ff;
+--accent2:#ff6b6b;
+--accent3:#00e5c0;
+--grad:linear-gradient(135deg,#6c63ff,#ff6b6b);
+--grad2:linear-gradient(135deg,#00e5c0,#6c63ff);
+--font-display:'Syne',sans-serif;
+--font-body:'DM Sans',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.7;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;border:none;background:none;font:inherit}
+ul{list-style:none}
+
+/* SCROLLBAR */
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--accent);border-radius:2px}
+
+/* NOISE OVERLAY */
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;z-index:1000;opacity:0.4}
+
+/* CURSOR */
+.cursor{position:fixed;width:10px;height:10px;background:var(--accent);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:transform .1s}
+.cursor-follower{position:fixed;width:36px;height:36px;border:1px solid rgba(108,99,255,.4);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:all .15s ease}
+
+/* GLASSMORPHISM */
+.glass{background:var(--surface);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--border)}
+.glass2{background:var(--surface2);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--border2)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:900;padding:20px 0;transition:all .4s ease}
+nav.scrolled{padding:14px 0;background:rgba(8,10,15,.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--font-display);font-size:24px;font-weight:800;letter-spacing:-0.5px}
+.logo .neon{color:#e8ff00;-webkit-text-fill-color:#e8ff00}
+.nav-links{display:flex;gap:36px;align-items:center}
+.nav-links a{font-size:14px;font-weight:500;color:var(--text2);transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{padding:10px 22px;background:var(--grad);border-radius:100px;font-size:14px;font-weight:600;color:#fff;transition:opacity .2s,transform .2s}
+.nav-cta:hover{opacity:.9;transform:translateY(-1px)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.hamburger span{display:block;width:24px;height:2px;background:var(--text);border-radius:2px;transition:all .3s}
+.mobile-menu{display:none;position:fixed;inset:0;background:rgba(8,10,15,.97);z-index:800;flex-direction:column;align-items:center;justify-content:center;gap:32px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:var(--font-display);font-size:32px;font-weight:700;color:var(--text2);transition:color .2s}
+.mobile-menu a:hover{color:var(--text)}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:100px 32px 60px}
+.hero-bg{position:absolute;inset:0;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.35}
+.orb1{width:600px;height:600px;background:radial-gradient(circle,#6c63ff,transparent);top:-100px;left:-100px}
+.orb2{width:500px;height:500px;background:radial-gradient(circle,#ff6b6b,transparent);bottom:-50px;right:-100px}
+.orb3{width:400px;height:400px;background:radial-gradient(circle,#00e5c0,transparent);top:50%;left:50%;transform:translate(-50%,-50%)}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(108,99,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(108,99,255,.06) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse at center,black 20%,transparent 80%)}
+.hero-inner{max-width:1200px;margin:0 auto;width:100%;position:relative;z-index:2}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border-radius:100px;border:1px solid rgba(108,99,255,.4);background:rgba(108,99,255,.1);font-size:13px;color:var(--accent);margin-bottom:28px}
+.hero-badge::before{content:'';display:block;width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.5)}}
+.hero h1{font-family:var(--font-display);font-size:clamp(44px,7vw,88px);font-weight:800;line-height:1.0;letter-spacing:-2px;margin-bottom:18px}
+.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero h1 .grad2{background:var(--grad2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub{font-size:17px;color:var(--text2);max-width:540px;margin-bottom:32px;line-height:1.7}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:0}
+.btn-primary{padding:16px 36px;background:var(--grad);border-radius:100px;font-weight:600;font-size:16px;color:#fff;transition:all .3s;position:relative;overflow:hidden}
+.btn-primary::after{content:'';position:absolute;inset:0;background:#fff;opacity:0;transition:opacity .3s}
+.btn-primary:hover::after{opacity:.1}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 40px rgba(108,99,255,.4)}
+.btn-secondary{padding:16px 36px;border-radius:100px;font-weight:600;font-size:16px;color:var(--text);border:1px solid var(--border2);background:var(--surface);backdrop-filter:blur(10px);transition:all .3s}
+.btn-secondary:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:48px;flex-wrap:wrap}
+.stat-item{display:flex;flex-direction:column}
+.stat-num{font-family:var(--font-display);font-size:36px;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-label{font-size:13px;color:var(--text3);margin-top:2px}
+.hero-visual{position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:520px;opacity:.15;pointer-events:none}
+
+/* MARQUEE */
+.marquee-section{padding:40px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;background:var(--bg2)}
+.marquee-track{display:flex;gap:64px;animation:marquee 30s linear infinite;white-space:nowrap}
+.marquee-track:hover{animation-play-state:paused}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marquee-item{font-family:var(--font-display);font-size:14px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--text3);display:flex;align-items:center;gap:16px}
+.marquee-dot{width:4px;height:4px;border-radius:50%;background:var(--accent)}
+
+/* SECTION SHARED */
+section{padding:72px 32px}
+.section-inner{max-width:1200px;margin:0 auto}
+.section-badge{display:inline-flex;align-items:center;gap:8px;padding:5px 14px;border-radius:100px;border:1px solid var(--border2);font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--text2);margin-bottom:12px}
+.section-title{font-family:var(--font-display);font-size:clamp(32px,4vw,52px);font-weight:800;line-height:1.1;letter-spacing:-1.5px;margin-bottom:14px}
+.section-sub{font-size:17px;color:var(--text2);max-width:560px;line-height:1.7}
+.grad-text{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.grad2-text{background:var(--grad2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+/* SERVICES */
+#services{background:var(--bg2)}
+.services-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px;gap:32px;flex-wrap:wrap}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:2px;border:1px solid var(--border)}
+.service-card{padding:32px 28px;position:relative;overflow:hidden;transition:all .4s ease;cursor:default;background:var(--bg2)}
+.service-card::before{content:'';position:absolute;inset:0;background:var(--grad);opacity:0;transition:opacity .4s}
+.service-card:hover::before{opacity:.05}
+.service-card:hover{background:var(--bg3);transform:translateY(-2px)}
+.service-card:hover .service-icon{transform:scale(1.1) rotate(-5deg)}
+.service-num{font-family:var(--font-display);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--text3);margin-bottom:16px}
+.service-icon{width:48px;height:48px;border-radius:14px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:22px;transition:all .4s;position:relative;z-index:1}
+.service-card h3{font-family:var(--font-display);font-size:22px;font-weight:700;margin-bottom:14px;letter-spacing:-.5px;position:relative;z-index:1}
+.service-card p{font-size:15px;color:var(--text2);line-height:1.7;position:relative;z-index:1}
+.service-tag{display:inline-flex;margin-top:20px;padding:4px 12px;border-radius:100px;background:rgba(108,99,255,.12);border:1px solid rgba(108,99,255,.2);font-size:12px;color:var(--accent);position:relative;z-index:1}
+
+/* PORTFOLIO */
+#portfolio{background:var(--bg)}
+.portfolio-filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:48px}
+.filter-btn{padding:8px 20px;border-radius:100px;font-size:13px;font-weight:500;border:1px solid var(--border);color:var(--text2);background:transparent;transition:all .2s}
+.filter-btn.active,.filter-btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.portfolio-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.port-item{border-radius:20px;overflow:hidden;position:relative;cursor:pointer;group:true}
+.port-item:nth-child(1),.port-item:nth-child(4){grid-column:span 7}
+.port-item:nth-child(2),.port-item:nth-child(3){grid-column:span 5}
+.port-img{aspect-ratio:16/10;background:var(--bg3);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;border:1px solid var(--border)}
+.port-img .mock{position:absolute;inset:0;display:flex;flex-direction:column;padding:24px;gap:10px}
+.mock-bar{height:8px;border-radius:4px;background:var(--border2)}
+.mock-bar.accent{background:var(--accent);width:40%}
+.mock-bar.s{width:60%;height:5px}
+.mock-bar.xs{width:35%;height:5px}
+.mock-block{flex:1;border-radius:10px;background:var(--surface)}
+.port-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(8,10,15,.95) 0%,rgba(8,10,15,.3) 60%,transparent 100%);opacity:0;transition:opacity .4s;display:flex;align-items:flex-end;padding:28px}
+.port-item:hover .port-overlay{opacity:1}
+.port-info h4{font-family:var(--font-display);font-size:18px;font-weight:700;margin-bottom:4px}
+.port-info span{font-size:13px;color:var(--text2)}
+.port-arrow{position:absolute;top:20px;right:20px;width:36px;height:36px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;transform:translate(10px,-10px);opacity:0;transition:all .3s}
+.port-item:hover .port-arrow{opacity:1;transform:translate(0,0)}
+
+/* PRICING */
+#pricing{background:var(--bg2)}
+.pricing-toggle{display:flex;align-items:center;gap:16px;margin-bottom:40px}
+.toggle-label{font-size:14px;color:var(--text2)}
+.toggle{position:relative;width:48px;height:26px;cursor:pointer}
+.toggle input{opacity:0;width:0;height:0}
+.toggle-slider{position:absolute;inset:0;background:var(--surface);border:1px solid var(--border2);border-radius:100px;transition:.3s}
+.toggle-slider::before{content:'';position:absolute;width:18px;height:18px;left:3px;top:3px;background:var(--text2);border-radius:50%;transition:.3s}
+.toggle input:checked+.toggle-slider{background:var(--accent);border-color:var(--accent)}
+.toggle input:checked+.toggle-slider::before{transform:translateX(22px);background:#fff}
+.save-badge{padding:3px 10px;background:rgba(0,229,192,.15);border:1px solid rgba(0,229,192,.3);border-radius:100px;font-size:11px;font-weight:600;color:var(--accent3)}
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.pricing-card{padding:28px;border-radius:24px;position:relative;overflow:hidden;transition:transform .3s}
+.pricing-card:hover{transform:translateY(-6px)}
+.pricing-card.popular{background:linear-gradient(135deg,rgba(108,99,255,.15),rgba(255,107,107,.08));border:1px solid rgba(108,99,255,.4)}
+.pricing-card.popular::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad)}
+.pop-badge{position:absolute;top:20px;right:20px;padding:4px 12px;background:var(--grad);border-radius:100px;font-size:11px;font-weight:700;color:#fff}
+.price-plan{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--text2);margin-bottom:16px}
+.price-amount{font-family:var(--font-display);font-size:52px;font-weight:800;letter-spacing:-2px;margin-bottom:4px;line-height:1}
+.price-amount sup{font-size:24px;vertical-align:top;margin-top:8px}
+.price-period{font-size:14px;color:var(--text3);margin-bottom:28px}
+.price-desc{font-size:14px;color:var(--text2);margin-bottom:28px;padding-bottom:28px;border-bottom:1px solid var(--border)}
+.price-features{display:flex;flex-direction:column;gap:12px;margin-bottom:36px}
+.price-features li{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text2)}
+.price-features li::before{content:'✓';display:flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:rgba(108,99,255,.15);color:var(--accent);font-size:11px;font-weight:700;flex-shrink:0}
+.price-features li.off{opacity:.4}
+.price-features li.off::before{content:'×';background:rgba(255,255,255,.05);color:var(--text3)}
+.btn-plan{width:100%;padding:14px;border-radius:100px;font-size:14px;font-weight:600;transition:all .3s;text-align:center;display:block}
+.btn-plan.filled{background:var(--grad);color:#fff}
+.btn-plan.filled:hover{transform:translateY(-1px);box-shadow:0 12px 30px rgba(108,99,255,.4)}
+.btn-plan.outline{border:1px solid var(--border2);color:var(--text);background:var(--surface)}
+.btn-plan.outline:hover{border-color:var(--accent);color:var(--accent)}
+
+/* TESTIMONIALS */
+#testimonials{background:var(--bg)}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;margin-top:40px}
+.testi-card{padding:32px;border-radius:20px;border:1px solid var(--border);background:var(--surface);transition:all .3s;position:relative}
+.testi-card:hover{border-color:var(--border2);transform:translateY(-4px);background:var(--surface2)}
+.testi-quote{font-size:32px;color:var(--accent);font-family:Georgia,serif;line-height:1;margin-bottom:16px}
+.testi-text{font-size:15px;color:var(--text2);line-height:1.7;margin-bottom:24px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-avatar{width:44px;height:44px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:14px;font-weight:700;color:#fff}
+.testi-name{font-size:14px;font-weight:600}
+.testi-role{font-size:12px;color:var(--text3)}
+.testi-stars{display:flex;gap:2px;margin-bottom:14px}
+.testi-stars span{color:#f59e0b;font-size:14px}
+
+/* FAQ */
+#faq{background:var(--bg2)}
+.faq-layout{display:grid;grid-template-columns:1fr 1.6fr;gap:80px;align-items:start}
+.faq-list{display:flex;flex-direction:column;gap:2px;margin-top:24px}
+.faq-item{border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:border-color .3s}
+.faq-item.open{border-color:rgba(108,99,255,.4)}
+.faq-q{padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;font-size:15px;font-weight:500;transition:background .3s}
+.faq-item.open .faq-q{background:rgba(108,99,255,.06)}
+.faq-icon{width:28px;height:28px;border-radius:50%;border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;color:var(--text2);transition:all .3s}
+.faq-item.open .faq-icon{background:var(--accent);border-color:var(--accent);color:#fff;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s}
+.faq-item.open .faq-a{max-height:400px;padding:0 24px 20px}
+.faq-a p{font-size:14px;color:var(--text2);line-height:1.7}
+
+/* CONTACT */
+#contact{background:var(--bg)}
+.contact-layout{display:grid;grid-template-columns:1fr 1.2fr;gap:80px;align-items:start}
+.contact-info{display:flex;flex-direction:column;gap:32px;margin-top:40px}
+.contact-item{display:flex;align-items:flex-start;gap:16px}
+.contact-icon{width:44px;height:44px;border-radius:12px;background:rgba(108,99,255,.12);border:1px solid rgba(108,99,255,.2);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.contact-label{font-size:12px;color:var(--text3);text-transform:uppercase;letter-spacing:1px;font-weight:600;margin-bottom:4px}
+.contact-val{font-size:15px;font-weight:500}
+.contact-form{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:32px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-group{display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
+.form-group label{font-size:13px;font-weight:500;color:var(--text2)}
+.form-group input,.form-group select,.form-group textarea{background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:10px;padding:12px 16px;color:var(--text);font:inherit;font-size:14px;outline:none;transition:border-color .2s,background .2s;resize:vertical}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent);background:rgba(108,99,255,.06)}
+.form-group textarea{min-height:120px}
+.form-group select option{background:var(--bg3)}
+.form-submit{width:100%;padding:16px;background:var(--grad);border-radius:100px;font-size:15px;font-weight:600;color:#fff;transition:all .3s;cursor:pointer}
+.form-submit:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(108,99,255,.4)}
+
+/* FOOTER */
+footer{background:var(--bg2);border-top:1px solid var(--border);padding:56px 32px 32px}
+.footer-inner{max-width:1200px;margin:0 auto}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:40px}
+.footer-brand p{font-size:14px;color:var(--text2);line-height:1.7;margin-top:16px;max-width:280px}
+.footer-social{display:flex;gap:10px;margin-top:24px}
+.social-btn{width:36px;height:36px;border-radius:10px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:14px;transition:all .2s}
+.social-btn:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px)}
+.footer-col h5{font-family:var(--font-display);font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--text3);margin-bottom:20px}
+.footer-col a{display:block;font-size:14px;color:var(--text2);margin-bottom:10px;transition:color .2s}
+.footer-col a:hover{color:var(--text)}
+.footer-bottom{border-top:1px solid var(--border);padding-top:32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer-bottom p{font-size:13px;color:var(--text3)}
+.footer-legal{display:flex;gap:24px}
+.footer-legal a{font-size:13px;color:var(--text3);transition:color .2s}
+.footer-legal a:hover{color:var(--text)}
+
+/* WHATSAPP */
+.whatsapp-cta{position:fixed;bottom:32px;right:32px;z-index:800;display:flex;align-items:center;gap:12px}
+.whatsapp-bubble{background:#25d366;color:#fff;padding:8px 16px;border-radius:100px;font-size:13px;font-weight:600;white-space:nowrap;transform:scaleX(0);transform-origin:right;transition:transform .3s;opacity:0}
+.whatsapp-cta:hover .whatsapp-bubble{transform:scaleX(1);opacity:1}
+.whatsapp-btn{width:54px;height:54px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 8px 24px rgba(37,211,102,.4);animation:waBounce 3s infinite;transition:transform .2s}
+.whatsapp-btn:hover{transform:scale(1.1)}
+@keyframes waBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+/* ANIMATIONS */
+.fade-up{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .7s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+.fade-in{opacity:0;transition:opacity .8s ease}
+.fade-in.visible{opacity:1}
+.slide-left{opacity:0;transform:translateX(-40px);transition:opacity .7s ease,transform .7s ease}
+.slide-left.visible{opacity:1;transform:translateX(0)}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+.faq-layout,.contact-layout{grid-template-columns:1fr}
+.footer-top{grid-template-columns:1fr 1fr}
+.portfolio-grid{grid-template-columns:1fr 1fr}
+.port-item:nth-child(1),.port-item:nth-child(2),.port-item:nth-child(3),.port-item:nth-child(4){grid-column:span 6}
+}
+@media(max-width:768px){
+section{padding:56px 20px}
+#hero{padding:90px 20px 48px}
+.nav-inner{padding:0 20px}
+.nav-links{display:none}
+.hamburger{display:flex}
+.hero h1{letter-spacing:-1px}
+.hero-stats{gap:28px}
+.stat-num{font-size:28px}
+.services-grid{grid-template-columns:1fr}
+.portfolio-grid{grid-template-columns:1fr}
+.port-item:nth-child(n){grid-column:span 12}
+.pricing-grid{grid-template-columns:1fr}
+.testi-grid{grid-template-columns:1fr}
+.footer-top{grid-template-columns:1fr;gap:32px}
+.form-row{grid-template-columns:1fr}
+.contact-form{padding:28px 24px}
+.hero-visual{display:none}
+}
+@media(max-width:480px){
+.hero-actions{flex-direction:column}
+.btn-primary,.btn-secondary{text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursor-follower"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="logo">HY<span class="neon">TR</span>IX</a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" onclick="openProjectChat(event)" class="nav-cta">Get Started</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#portfolio" onclick="closeMenu()">Work</a>
+  <a href="#pricing" onclick="closeMenu()">Pricing</a>
+  <a href="#testimonials" onclick="closeMenu()">Reviews</a>
+  <a href="#faq" onclick="closeMenu()">FAQ</a>
+  <a href="#contact" onclick="closeMenu();openProjectChat(event)" style="color:var(--accent)">Get Started →</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+    <div class="hero-grid"></div>
+  </div>
+  <div class="hero-inner">
+
+    <h1 class="fade-up" style="transition-delay:.1s">
+      We Build<br><span class="grad">Digital</span><br><span class="grad2">Experiences</span>
+    </h1>
+    <p class="hero-sub fade-up" style="transition-delay:.2s">
+      HYTRIX transforms ambitious brands into digital powerhouses. From stunning design to high-performance development — we do it all.
+    </p>
+    <div class="hero-actions fade-up" style="transition-delay:.3s">
+      <a href="#contact" class="btn-primary" onclick="openProjectChat(event)">Start a Project →</a>
+      <a href="#portfolio" class="btn-secondary" onclick="openWorkShowcase(event)">View Our Work</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marqueeTrack">
+    <span class="marquee-item"><span class="marquee-dot"></span>Branding</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Web Development</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>UI/UX Design</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Digital Marketing</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Mobile Apps</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>SEO Strategy</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Motion Design</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Brand Identity</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Branding</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Web Development</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>UI/UX Design</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Digital Marketing</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Mobile Apps</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>SEO Strategy</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Motion Design</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Brand Identity</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="services-header">
+      <div>
+        <span class="section-badge fade-up">What We Do</span>
+        <h2 class="section-title fade-up">Services that<br><span class="grad-text">drive growth</span></h2>
+      </div>
+      <p class="section-sub fade-up">We combine strategy, design, and technology to create solutions that truly work for your business goals.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <p class="service-num">01</p>
+        <div class="service-icon">🎨</div>
+        <h3>Brand Identity</h3>
+        <p>Crafting memorable brand systems that communicate your unique value — from logo to full visual language.</p>
+        <span class="service-tag">Design</span>
+      </div>
+      <div class="service-card fade-up" style="transition-delay:.1s">
+        <p class="service-num">02</p>
+        <div class="service-icon">💻</div>
+        <h3>Web Development</h3>
+        <p>High-performance websites and web apps built with cutting-edge tech. Fast, secure, and beautifully engineered.</p>
+        <span class="service-tag">Development</span>
+      </div>
+      <div class="service-card fade-up" style="transition-delay:.2s">
+        <p class="service-num">03</p>
+        <div class="service-icon">📱</div>
+        <h3>UI/UX Design</h3>
+        <p>User-centered design that converts visitors into customers. Research-backed, pixel-perfect interfaces.</p>
+        <span class="service-tag">Design</span>
+      </div>
+
+      <div class="service-card fade-up" style="transition-delay:.3s">
+        <p class="service-num">04</p>
+        <div class="service-icon">📲</div>
+        <h3>Mobile Applications</h3>
+        <p>Native and cross-platform mobile apps that delight users and drive engagement at scale.</p>
+        <span class="service-tag">Development</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="section-inner">
+    <span class="section-badge fade-up">Our Work</span>
+    <h2 class="section-title fade-up">Selected <span class="grad2-text">Projects</span></h2>
+    <div class="portfolio-filter fade-up">
+      <button class="filter-btn active" onclick="filterPort(this,'all')">All</button>
+      <button class="filter-btn" onclick="filterPort(this,'design')">Design</button>
+      <button class="filter-btn" onclick="filterPort(this,'dev')">Development</button>
+      <button class="filter-btn" onclick="filterPort(this,'marketing')">Marketing</button>
+    </div>
+    <div class="portfolio-grid">
+      <div class="port-item fade-up" data-cat="design" onclick="openDemo('nexus')">
+        <div class="port-img" style="height:300px;background:linear-gradient(135deg,#0e0520,#1a0a35,#100d28);overflow:hidden;">
+          <svg width="100%" height="100%" viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg" style="position:absolute;inset:0">
+            <defs>
+              <radialGradient id="ng1" cx="30%" cy="40%" r="60%"><stop offset="0%" stop-color="#6c63ff" stop-opacity="0.35"/><stop offset="100%" stop-color="#6c63ff" stop-opacity="0"/></radialGradient>
+              <radialGradient id="ng2" cx="80%" cy="70%" r="50%"><stop offset="0%" stop-color="#ff6b6b" stop-opacity="0.25"/><stop offset="100%" stop-color="#ff6b6b" stop-opacity="0"/></radialGradient>
+              <linearGradient id="nlogoGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6c63ff"/><stop offset="100%" stop-color="#ff6b6b"/></linearGradient>
+              <filter id="nglow"><feGaussianBlur stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <!-- Bg blobs -->
+            <ellipse cx="140" cy="120" rx="180" ry="160" fill="url(#ng1)"/>
+            <ellipse cx="430" cy="210" rx="150" ry="130" fill="url(#ng2)"/>
+            <!-- Grid lines -->
+            <g stroke="rgba(108,99,255,0.08)" stroke-width="1">
+              <line x1="0" y1="60" x2="560" y2="60"/><line x1="0" y1="120" x2="560" y2="120"/>
+              <line x1="0" y1="180" x2="560" y2="180"/><line x1="0" y1="240" x2="560" y2="240"/>
+              <line x1="80" y1="0" x2="80" y2="300"/><line x1="180" y1="0" x2="180" y2="300"/>
+              <line x1="280" y1="0" x2="280" y2="300"/><line x1="380" y1="0" x2="380" y2="300"/>
+              <line x1="480" y1="0" x2="480" y2="300"/>
+            </g>
+            <!-- Central Logo mark -->
+            <circle cx="200" cy="150" r="72" fill="url(#nlogoGrad)" opacity="0.15" filter="url(#nglow)"/>
+            <circle cx="200" cy="150" r="60" fill="none" stroke="url(#nlogoGrad)" stroke-width="1.5" opacity="0.6"/>
+            <circle cx="200" cy="150" r="42" fill="url(#nlogoGrad)" opacity="0.12"/>
+            <!-- N letterform -->
+            <text x="200" y="166" font-family="Georgia, serif" font-size="52" font-weight="900" text-anchor="middle" fill="url(#nlogoGrad)" filter="url(#nglow)">N</text>
+            <!-- Brand name -->
+            <text x="200" y="236" font-family="Georgia, serif" font-size="13" font-weight="700" fill="white" text-anchor="middle" letter-spacing="6" opacity="0.9">NEXUS</text>
+            <text x="200" y="254" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.35)" text-anchor="middle" letter-spacing="3">INNOVATION STUDIO</text>
+            <!-- Color swatches panel -->
+            <rect x="330" y="78" width="190" height="136" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <text x="347" y="100" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.35)" letter-spacing="1.5">BRAND COLORS</text>
+            <rect x="347" y="110" width="26" height="26" rx="6" fill="#6c63ff"/>
+            <rect x="379" y="110" width="26" height="26" rx="6" fill="#ff6b6b"/>
+            <rect x="411" y="110" width="26" height="26" rx="6" fill="#00e5c0"/>
+            <rect x="443" y="110" width="26" height="26" rx="6" fill="#1a0a2e"/>
+            <rect x="475" y="110" width="26" height="26" rx="6" fill="#f0f2f8"/>
+            <text x="347" y="158" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.35)" letter-spacing="1.5">TYPOGRAPHY</text>
+            <text x="347" y="176" font-family="Georgia, serif" font-size="17" font-weight="700" fill="white">Display Aa</text>
+            <text x="347" y="196" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,0.5)">Body text / DM Sans</text>
+            <!-- Tag -->
+            <rect x="330" y="228" width="72" height="22" rx="11" fill="rgba(108,99,255,0.2)" stroke="rgba(108,99,255,0.4)" stroke-width="1"/>
+            <text x="366" y="243" font-family="sans-serif" font-size="9" font-weight="700" fill="#a78bfa" text-anchor="middle" letter-spacing="0.5">BRANDING</text>
+            <rect x="410" y="228" width="82" height="22" rx="11" fill="rgba(255,107,107,0.12)" stroke="rgba(255,107,107,0.3)" stroke-width="1"/>
+            <text x="451" y="243" font-family="sans-serif" font-size="9" font-weight="700" fill="#ff6b6b" text-anchor="middle" letter-spacing="0.5">IDENTITY</text>
+          </svg>
+        </div>
+        <div class="port-overlay">
+          <div class="port-info"><h4>NEXUS Brand Identity</h4><span>Brand Design · 2024</span></div>
+          <div class="port-arrow">↗</div>
+        </div>
+      </div>
+      <div class="port-item fade-up" data-cat="dev" style="transition-delay:.1s" onclick="openDemo('fintech')">
+        <div class="port-img" style="height:300px;background:linear-gradient(135deg,#050e1c,#071828,#040f1a);overflow:hidden;">
+          <svg width="100%" height="100%" viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg" style="position:absolute;inset:0">
+            <defs>
+              <linearGradient id="fg1" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#00e5c0" stop-opacity="0.9"/><stop offset="100%" stop-color="#00e5c0" stop-opacity="0"/></linearGradient>
+              <linearGradient id="fg2" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#6c63ff" stop-opacity="0.7"/><stop offset="100%" stop-color="#6c63ff" stop-opacity="0"/></linearGradient>
+              <radialGradient id="fglow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00e5c0" stop-opacity="0.15"/><stop offset="100%" stop-color="#00e5c0" stop-opacity="0"/></radialGradient>
+              <clipPath id="chartClip"><rect x="18" y="100" width="240" height="130"/></clipPath>
+            </defs>
+            <ellipse cx="130" cy="170" rx="200" ry="140" fill="url(#fglow)"/>
+            <!-- Top nav bar -->
+            <rect x="18" y="18" width="384" height="38" rx="8" fill="rgba(0,229,192,0.06)" stroke="rgba(0,229,192,0.12)" stroke-width="1"/>
+            <text x="34" y="41" font-family="sans-serif" font-size="12" font-weight="800" fill="#00e5c0">FlowPay</text>
+            <circle cx="390" cy="37" r="12" fill="url(#fg2)"/>
+            <text x="390" y="42" font-family="sans-serif" font-size="9" font-weight="700" fill="white" text-anchor="middle">A</text>
+            <!-- KPI cards -->
+            <rect x="18" y="66" width="86" height="44" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <text x="28" y="83" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.4)" letter-spacing="0.5">BALANCE</text>
+            <text x="28" y="99" font-family="sans-serif" font-size="12" font-weight="700" fill="white">₹2.48L</text>
+            <text x="88" y="96" font-family="sans-serif" font-size="8" fill="#00e5c0" text-anchor="end">↑12.4%</text>
+
+            <rect x="112" y="66" width="86" height="44" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <text x="122" y="83" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.4)" letter-spacing="0.5">INCOME</text>
+            <text x="122" y="99" font-family="sans-serif" font-size="12" font-weight="700" fill="white">₹84.2K</text>
+            <text x="182" y="96" font-family="sans-serif" font-size="8" fill="#00e5c0" text-anchor="end">↑8.1%</text>
+
+            <rect x="206" y="66" width="86" height="44" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+            <text x="216" y="83" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.4)" letter-spacing="0.5">SAVINGS</text>
+            <text x="216" y="99" font-family="sans-serif" font-size="12" font-weight="700" fill="white">₹52.8K</text>
+            <text x="276" y="96" font-family="sans-serif" font-size="8" fill="#00e5c0" text-anchor="end">↑18.9%</text>
+
+            <rect x="300" y="66" width="102" height="44" rx="7" fill="rgba(0,229,192,0.08)" stroke="rgba(0,229,192,0.2)" stroke-width="1"/>
+            <text x="310" y="83" font-family="sans-serif" font-size="7" fill="rgba(0,229,192,0.6)" letter-spacing="0.5">NET PROFIT</text>
+            <text x="310" y="99" font-family="sans-serif" font-size="12" font-weight="700" fill="#00e5c0">+₹31.4K</text>
+
+            <!-- Chart area -->
+            <rect x="18" y="120" width="240" height="106" rx="8" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+            <text x="30" y="136" font-family="sans-serif" font-size="8" fill="rgba(255,255,255,0.35)" letter-spacing="0.5">REVENUE TREND</text>
+            <!-- Chart line -->
+            <g clip-path="url(#chartClip)">
+              <path d="M30,215 L70,195 L110,205 L140,178 L175,165 L205,148 L235,130" stroke="#00e5c0" stroke-width="2" fill="none"/>
+              <path d="M30,215 L70,195 L110,205 L140,178 L175,165 L205,148 L235,130 L235,226 L30,226 Z" fill="url(#fg1)" opacity="0.3"/>
+              <path d="M30,225 L70,210 L110,218 L140,198 L175,188 L205,172 L235,160" stroke="rgba(108,99,255,0.5)" stroke-width="1.5" fill="none" stroke-dasharray="3,3"/>
+              <path d="M30,225 L70,210 L110,218 L140,198 L175,188 L205,172 L235,160 L235,226 L30,226 Z" fill="url(#fg2)" opacity="0.15"/>
+              <!-- Data dots -->
+              <circle cx="235" cy="130" r="4" fill="#00e5c0"/>
+              <circle cx="205" cy="148" r="3" fill="#00e5c0" opacity="0.7"/>
+            </g>
+            <!-- Legend -->
+            <line x1="30" y1="219" x2="46" y2="219" stroke="#00e5c0" stroke-width="2"/>
+            <text x="50" y="222" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Revenue</text>
+            <line x1="100" y1="219" x2="116" y2="219" stroke="rgba(108,99,255,0.5)" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <text x="120" y="222" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Forecast</text>
+
+            <!-- Transaction list -->
+            <rect x="268" y="120" width="134" height="106" rx="8" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+            <text x="280" y="136" font-family="sans-serif" font-size="8" fill="rgba(255,255,255,0.35)" letter-spacing="0.5">RECENT</text>
+            <!-- Transactions -->
+            <g>
+              <circle cx="282" cy="153" r="8" fill="rgba(0,229,192,0.15)"/><text x="282" y="157" font-family="sans-serif" font-size="8" fill="#00e5c0" text-anchor="middle">↑</text>
+              <text x="296" y="151" font-family="sans-serif" font-size="8" font-weight="600" fill="white">Stripe</text>
+              <text x="296" y="161" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.35)">Payment</text>
+              <text x="394" y="157" font-family="sans-serif" font-size="8" font-weight="600" fill="#00e5c0" text-anchor="end">+₹8,400</text>
+            </g>
+            <line x1="278" y1="170" x2="394" y2="170" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+            <g>
+              <circle cx="282" cy="183" r="8" fill="rgba(255,107,107,0.15)"/><text x="282" y="187" font-family="sans-serif" font-size="8" fill="#ff6b6b" text-anchor="middle">↓</text>
+              <text x="296" y="181" font-family="sans-serif" font-size="8" font-weight="600" fill="white">AWS</text>
+              <text x="296" y="191" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.35)">Cloud</text>
+              <text x="394" y="187" font-family="sans-serif" font-size="8" font-weight="600" fill="#ff6b6b" text-anchor="end">-₹2,190</text>
+            </g>
+            <line x1="278" y1="200" x2="394" y2="200" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+            <g>
+              <circle cx="282" cy="213" r="8" fill="rgba(0,229,192,0.15)"/><text x="282" y="217" font-family="sans-serif" font-size="8" fill="#00e5c0" text-anchor="middle">↑</text>
+              <text x="296" y="211" font-family="sans-serif" font-size="8" font-weight="600" fill="white">Razorpay</text>
+              <text x="296" y="221" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.35)">Transfer</text>
+              <text x="394" y="217" font-family="sans-serif" font-size="8" font-weight="600" fill="#00e5c0" text-anchor="end">+₹14,800</text>
+            </g>
+
+            <!-- Bottom tag -->
+            <rect x="18" y="236" width="80" height="20" rx="10" fill="rgba(0,229,192,0.12)" stroke="rgba(0,229,192,0.3)" stroke-width="1"/>
+            <text x="58" y="250" font-family="sans-serif" font-size="8" font-weight="700" fill="#00e5c0" text-anchor="middle" letter-spacing="0.5">FINTECH</text>
+            <rect x="106" y="236" width="80" height="20" rx="10" fill="rgba(108,99,255,0.12)" stroke="rgba(108,99,255,0.3)" stroke-width="1"/>
+            <text x="146" y="250" font-family="sans-serif" font-size="8" font-weight="700" fill="#a78bfa" text-anchor="middle" letter-spacing="0.5">DASHBOARD</text>
+          </svg>
+        </div>
+        <div class="port-overlay">
+          <div class="port-info"><h4>Fintech Dashboard UI</h4><span>Web Development · 2024</span></div>
+          <div class="port-arrow">↗</div>
+        </div>
+      </div>
+      <div class="port-item fade-up" data-cat="marketing" style="transition-delay:.2s" onclick="openDemo('velo')">
+        <div class="port-img" style="height:300px;background:linear-gradient(135deg,#160518,#250a20,#0f0318);overflow:hidden;">
+          <svg width="100%" height="100%" viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg" style="position:absolute;inset:0">
+            <defs>
+              <linearGradient id="vg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6c63ff"/><stop offset="100%" stop-color="#ff6b6b"/></linearGradient>
+              <radialGradient id="vglow1" cx="40%" cy="50%" r="55%"><stop offset="0%" stop-color="#ff6b6b" stop-opacity="0.2"/><stop offset="100%" stop-color="#ff6b6b" stop-opacity="0"/></radialGradient>
+              <radialGradient id="vglow2" cx="75%" cy="40%" r="45%"><stop offset="0%" stop-color="#6c63ff" stop-opacity="0.2"/><stop offset="100%" stop-color="#6c63ff" stop-opacity="0"/></radialGradient>
+              <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6c63ff"/><stop offset="100%" stop-color="#ff6b6b"/></linearGradient>
+            </defs>
+            <ellipse cx="160" cy="150" rx="200" ry="160" fill="url(#vglow1)"/>
+            <ellipse cx="320" cy="100" rx="160" ry="140" fill="url(#vglow2)"/>
+            <!-- Big stat -->
+            <text x="36" y="112" font-family="Georgia, serif" font-size="70" font-weight="900" fill="url(#vg1)" opacity="0.95">2.4M</text>
+            <text x="37" y="132" font-family="sans-serif" font-size="11" fill="rgba(255,255,255,0.4)" letter-spacing="2">IMPRESSIONS</text>
+            <!-- Growth line chart area -->
+            <rect x="36" y="148" width="348" height="90" rx="10" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+            <text x="50" y="164" font-family="sans-serif" font-size="8" fill="rgba(255,255,255,0.3)" letter-spacing="1">CAMPAIGN PERFORMANCE</text>
+            <!-- Bar chart -->
+            <g>
+              <rect x="60"  y="215" width="22" height="18" rx="3" fill="url(#barGrad)" opacity="0.4"/>
+              <rect x="90"  y="207" width="22" height="26" rx="3" fill="url(#barGrad)" opacity="0.5"/>
+              <rect x="120" y="196" width="22" height="37" rx="3" fill="url(#barGrad)" opacity="0.6"/>
+              <rect x="150" y="185" width="22" height="48" rx="3" fill="url(#barGrad)" opacity="0.7"/>
+              <rect x="180" y="175" width="22" height="58" rx="3" fill="url(#barGrad)" opacity="0.8"/>
+              <rect x="210" y="168" width="22" height="65" rx="3" fill="url(#barGrad)" opacity="0.85"/>
+              <rect x="240" y="174" width="22" height="59" rx="3" fill="url(#barGrad)" opacity="0.8"/>
+              <rect x="270" y="160" width="22" height="73" rx="3" fill="url(#barGrad)" opacity="0.9"/>
+              <rect x="300" y="153" width="22" height="80" rx="3" fill="url(#barGrad)"/>
+              <rect x="330" y="145" width="22" height="88" rx="3" fill="url(#barGrad)"/>
+              <!-- Highlight dot on last bar -->
+              <circle cx="341" cy="143" r="5" fill="white" opacity="0.9"/>
+              <circle cx="341" cy="143" r="9" fill="white" opacity="0.15"/>
+            </g>
+            <!-- Month labels -->
+            <text x="71"  y="243" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.25)" text-anchor="middle">Mar</text>
+            <text x="191" y="243" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.25)" text-anchor="middle">Jun</text>
+            <text x="311" y="243" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.25)" text-anchor="middle">Sep</text>
+            <text x="341" y="243" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.6)" text-anchor="middle">Oct</text>
+            <!-- Stats row -->
+            <rect x="36" y="255" width="78" height="32" rx="7" fill="rgba(108,99,255,0.12)" stroke="rgba(108,99,255,0.2)" stroke-width="1"/>
+            <text x="75" y="269" font-family="sans-serif" font-size="14" font-weight="800" fill="#a78bfa" text-anchor="middle">4.8x</text>
+            <text x="75" y="281" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.35)" text-anchor="middle">ROAS</text>
+
+            <rect x="122" y="255" width="78" height="32" rx="7" fill="rgba(255,107,107,0.1)" stroke="rgba(255,107,107,0.2)" stroke-width="1"/>
+            <text x="161" y="269" font-family="sans-serif" font-size="14" font-weight="800" fill="#ff6b6b" text-anchor="middle">+340%</text>
+            <text x="161" y="281" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.35)" text-anchor="middle">REACH</text>
+
+            <rect x="208" y="255" width="78" height="32" rx="7" fill="rgba(0,229,192,0.08)" stroke="rgba(0,229,192,0.2)" stroke-width="1"/>
+            <text x="247" y="269" font-family="sans-serif" font-size="14" font-weight="800" fill="#00e5c0" text-anchor="middle">62K</text>
+            <text x="247" y="281" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.35)" text-anchor="middle">LEADS</text>
+
+            <rect x="294" y="255" width="90" height="32" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <text x="339" y="269" font-family="sans-serif" font-size="14" font-weight="800" fill="white" text-anchor="middle">180%</text>
+            <text x="339" y="281" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.35)" text-anchor="middle">CONV RATE</text>
+          </svg>
+        </div>
+        <div class="port-overlay">
+          <div class="port-info"><h4>VELO Growth Campaign</h4><span>Digital Marketing · 2024</span></div>
+          <div class="port-arrow">↗</div>
+        </div>
+      </div>
+      <div class="port-item fade-up" data-cat="dev" style="transition-delay:.1s" onclick="openDemo('saas')">
+        <div class="port-img" style="height:260px;background:linear-gradient(135deg,#050e08,#081a0c,#040e06);overflow:hidden;">
+          <svg width="100%" height="100%" viewBox="0 0 560 260" xmlns="http://www.w3.org/2000/svg" style="position:absolute;inset:0">
+            <defs>
+              <radialGradient id="sg1" cx="25%" cy="50%" r="50%"><stop offset="0%" stop-color="#00e5c0" stop-opacity="0.12"/><stop offset="100%" stop-color="#00e5c0" stop-opacity="0"/></radialGradient>
+              <radialGradient id="sg2" cx="80%" cy="30%" r="45%"><stop offset="0%" stop-color="#6c63ff" stop-opacity="0.1"/><stop offset="100%" stop-color="#6c63ff" stop-opacity="0"/></radialGradient>
+              <linearGradient id="sbadge" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6c63ff"/><stop offset="100%" stop-color="#ff6b6b"/></linearGradient>
+            </defs>
+            <ellipse cx="130" cy="130" rx="220" ry="160" fill="url(#sg1)"/>
+            <ellipse cx="430" cy="80" rx="180" ry="140" fill="url(#sg2)"/>
+            <!-- Sidebar -->
+            <rect x="18" y="18" width="110" height="224" rx="10" fill="rgba(0,0,0,0.3)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+            <text x="32" y="38" font-family="sans-serif" font-size="8" fill="rgba(255,255,255,0.25)" letter-spacing="1">MAIN MENU</text>
+            <!-- Nav items -->
+            <rect x="24" y="44" width="98" height="26" rx="6" fill="rgba(108,99,255,0.18)" stroke="rgba(108,99,255,0.3)" stroke-width="1"/>
+            <text x="38" y="61" font-family="sans-serif" font-size="10" fill="#a78bfa">🏠 Dashboard</text>
+            <text x="38" y="85" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,0.4)">📊 Analytics</text>
+            <text x="38" y="107" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,0.4)">👥 Users</text>
+            <text x="38" y="129" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,0.4)">📦 Products</text>
+            <text x="38" y="151" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,0.4)">💬 Messages</text>
+            <text x="38" y="173" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,0.4)">⚙️ Settings</text>
+            <!-- Avatar at bottom -->
+            <circle cx="42" cy="225" r="10" fill="url(#sbadge)"/>
+            <text x="42" y="229" font-family="sans-serif" font-size="8" font-weight="700" fill="white" text-anchor="middle">JD</text>
+            <text x="57" y="221" font-family="sans-serif" font-size="8" font-weight="600" fill="white">John Doe</text>
+            <text x="57" y="231" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.3)">Admin</text>
+            <!-- Main area -->
+            <text x="146" y="35" font-family="sans-serif" font-size="14" font-weight="700" fill="white">Dashboard</text>
+            <text x="146" y="50" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.3)">Welcome back, John 👋</text>
+            <!-- KPI cards -->
+            <rect x="146" y="60" width="88" height="46" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+            <text x="158" y="77" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.35)" letter-spacing="0.5">MRR</text>
+            <text x="158" y="93" font-family="sans-serif" font-size="13" font-weight="700" fill="white">₹4.2L</text>
+            <text x="226" y="90" font-family="sans-serif" font-size="8" fill="#00e5c0" text-anchor="end">↑23%</text>
+
+            <rect x="242" y="60" width="88" height="46" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+            <text x="254" y="77" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.35)" letter-spacing="0.5">USERS</text>
+            <text x="254" y="93" font-family="sans-serif" font-size="13" font-weight="700" fill="white">1,284</text>
+            <text x="322" y="90" font-family="sans-serif" font-size="8" fill="#00e5c0" text-anchor="end">↑12%</text>
+
+            <rect x="338" y="60" width="88" height="46" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+            <text x="350" y="77" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.35)" letter-spacing="0.5">UPTIME</text>
+            <text x="350" y="93" font-family="sans-serif" font-size="13" font-weight="700" fill="white">94.2%</text>
+            <text x="418" y="90" font-family="sans-serif" font-size="8" fill="#00e5c0" text-anchor="end">+</text>
+
+            <rect x="434" y="60" width="108" height="46" rx="7" fill="rgba(0,229,192,0.06)" stroke="rgba(0,229,192,0.15)" stroke-width="1"/>
+            <text x="446" y="77" font-family="sans-serif" font-size="7" fill="rgba(0,229,192,0.5)" letter-spacing="0.5">AVG RESPONSE</text>
+            <text x="446" y="93" font-family="sans-serif" font-size="13" font-weight="700" fill="#00e5c0">48ms</text>
+            <text x="534" y="90" font-family="sans-serif" font-size="8" fill="#00e5c0" text-anchor="end">↓12</text>
+
+            <!-- Table -->
+            <rect x="146" y="116" width="396" height="126" rx="8" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+            <rect x="146" y="116" width="396" height="28" rx="8" fill="rgba(255,255,255,0.03)"/>
+            <text x="162" y="134" font-family="sans-serif" font-size="9" font-weight="600" fill="rgba(255,255,255,0.6)">Recent Users</text>
+            <!-- Table headers -->
+            <line x1="146" y1="144" x2="542" y2="144" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+            <text x="162" y="156" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.25)" letter-spacing="1">USER</text>
+            <text x="272" y="156" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.25)" letter-spacing="1">PLAN</text>
+            <text x="340" y="156" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.25)" letter-spacing="1">STATUS</text>
+            <text x="430" y="156" font-family="sans-serif" font-size="7" fill="rgba(255,255,255,0.25)" letter-spacing="1">MRR</text>
+            <!-- Row 1 -->
+            <line x1="146" y1="162" x2="542" y2="162" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+            <circle cx="162" cy="171" r="7" fill="url(#sbadge)"/><text x="162" y="175" font-family="sans-serif" font-size="6" fill="white" text-anchor="middle">A</text>
+            <text x="174" y="174" font-family="sans-serif" font-size="9" fill="white">Arjun M.</text>
+            <rect x="268" y="163" width="38" height="16" rx="8" fill="rgba(108,99,255,0.15)"/><text x="287" y="174" font-family="sans-serif" font-size="8" fill="#a78bfa" text-anchor="middle">Pro</text>
+            <rect x="336" y="163" width="44" height="16" rx="8" fill="rgba(16,185,129,0.15)"/><text x="358" y="174" font-family="sans-serif" font-size="8" fill="#10b981" text-anchor="middle">Active</text>
+            <text x="430" y="174" font-family="sans-serif" font-size="9" font-weight="600" fill="white">₹3,499</text>
+            <!-- Row 2 -->
+            <line x1="146" y1="184" x2="542" y2="184" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+            <circle cx="162" cy="193" r="7" fill="rgba(108,99,255,0.6)"/><text x="162" y="197" font-family="sans-serif" font-size="6" fill="white" text-anchor="middle">R</text>
+            <text x="174" y="196" font-family="sans-serif" font-size="9" fill="white">Rahul K.</text>
+            <rect x="268" y="185" width="62" height="16" rx="8" fill="rgba(108,99,255,0.15)"/><text x="299" y="196" font-family="sans-serif" font-size="8" fill="#a78bfa" text-anchor="middle">Enterprise</text>
+            <rect x="336" y="185" width="44" height="16" rx="8" fill="rgba(16,185,129,0.15)"/><text x="358" y="196" font-family="sans-serif" font-size="8" fill="#10b981" text-anchor="middle">Active</text>
+            <text x="430" y="196" font-family="sans-serif" font-size="9" font-weight="600" fill="white">₹12,999</text>
+            <!-- Row 3 -->
+            <line x1="146" y1="206" x2="542" y2="206" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+            <circle cx="162" cy="215" r="7" fill="rgba(255,107,107,0.5)"/><text x="162" y="219" font-family="sans-serif" font-size="6" fill="white" text-anchor="middle">V</text>
+            <text x="174" y="218" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.6)">Vivek R.</text>
+            <rect x="268" y="207" width="46" height="16" rx="8" fill="rgba(108,99,255,0.12)"/><text x="291" y="218" font-family="sans-serif" font-size="8" fill="#a78bfa" text-anchor="middle">Starter</text>
+            <rect x="336" y="207" width="54" height="16" rx="8" fill="rgba(255,107,107,0.1)"/><text x="363" y="218" font-family="sans-serif" font-size="8" fill="#ff6b6b" text-anchor="middle">Churned</text>
+            <text x="430" y="218" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.3)">₹0</text>
+            <!-- Code snippet badge -->
+            <rect x="146" y="249" width="100" height="22" rx="6" fill="rgba(0,229,192,0.07)" stroke="rgba(0,229,192,0.15)" stroke-width="1"/>
+            <text x="196" y="263" font-family="monospace" font-size="8" fill="#00e5c0" text-anchor="middle">const hytrix()</text>
+            <rect x="253" y="249" width="80" height="22" rx="6" fill="rgba(108,99,255,0.08)" stroke="rgba(108,99,255,0.18)" stroke-width="1"/>
+            <text x="293" y="263" font-family="sans-serif" font-size="8" fill="#a78bfa" text-anchor="middle">FULL STACK</text>
+          </svg>
+        </div>
+        <div class="port-overlay">
+          <div class="port-info"><h4>SaaS Platform Build</h4><span>Full Stack Dev · 2025</span></div>
+          <div class="port-arrow">↗</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO MODAL -->
+<div id="demoModal" style="display:none;position:fixed;inset:0;z-index:9000;background:rgba(0,0,0,.85);backdrop-filter:blur(10px);align-items:center;justify-content:center;padding:20px">
+  <div id="demoBox" style="background:#0d1018;border:1px solid rgba(108,99,255,.3);border-radius:24px;width:100%;max-width:960px;max-height:90vh;overflow:hidden;display:flex;flex-direction:column;animation:modalIn .35s cubic-bezier(.34,1.56,.64,1)">
+    <!-- Modal Header -->
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid rgba(255,255,255,.07);flex-shrink:0">
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="display:flex;gap:6px"><span style="width:12px;height:12px;border-radius:50%;background:#ff5f57;display:block"></span><span style="width:12px;height:12px;border-radius:50%;background:#febc2e;display:block"></span><span style="width:12px;height:12px;border-radius:50%;background:#28c840;display:block"></span></div>
+        <div style="height:18px;width:1px;background:rgba(255,255,255,.1)"></div>
+        <span id="demoTitle" style="font-family:var(--font-display);font-size:14px;font-weight:700;color:var(--text2)"></span>
+      </div>
+      <button onclick="closeDemo()" style="width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:var(--text2);font-size:16px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s" onmouseover="this.style.background='rgba(255,107,107,.2)';this.style.color='#ff6b6b'" onmouseout="this.style.background='rgba(255,255,255,.07)';this.style.color='var(--text2)'">✕</button>
+    </div>
+    <!-- Demo Content -->
+    <div id="demoContent" style="overflow-y:auto;flex:1"></div>
+  </div>
+</div>
+
+<style>
+@keyframes modalIn{from{opacity:0;transform:scale(.92) translateY(20px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.demo-nav{display:flex;gap:4px;background:rgba(255,255,255,.04);border-radius:8px;padding:4px}
+.demo-nav button{padding:6px 16px;border-radius:6px;font-size:13px;font-weight:500;color:var(--text2);background:transparent;border:none;cursor:pointer;transition:all .2s}
+.demo-nav button.active{background:rgba(108,99,255,.2);color:var(--accent)}
+.demo-nav button:hover:not(.active){color:var(--text)}
+.dash-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:20px}
+.dash-stat{font-family:var(--font-display);font-size:28px;font-weight:800}
+.dash-label{font-size:12px;color:var(--text3);margin-top:4px}
+.dash-up{font-size:11px;color:#10b981;margin-top:6px}
+.bar-track{height:8px;background:rgba(255,255,255,.06);border-radius:4px;margin-top:8px;overflow:hidden}
+.bar-fill{height:100%;border-radius:4px;transition:width 1s ease}
+.tag{padding:3px 10px;border-radius:100px;font-size:11px;font-weight:600}
+</style>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="section-inner">
+    <div style="text-align:center;margin-bottom:16px">
+      <span class="section-badge fade-up">Pricing</span>
+    </div>
+    <h2 class="section-title fade-up" style="text-align:center">Simple, <span class="grad-text">transparent</span> pricing</h2>
+    <p class="section-sub fade-up" style="text-align:center;margin:0 auto 40px">No hidden fees. No surprises. Just great work at fair prices.</p>
+    <div class="pricing-toggle fade-up" style="justify-content:center">
+      <span class="toggle-label">Monthly</span>
+      <label class="toggle"><input type="checkbox" id="billingToggle" onchange="toggleBilling()"><span class="toggle-slider"></span></label>
+      <span class="toggle-label">Annual</span>
+      <span class="save-badge">Save 20%</span>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card glass fade-up">
+        <p class="price-plan">Starter</p>
+        <div class="price-amount"><sup>₹</sup><span id="p1">3,999</span></div>
+        <p class="price-period">per project / month</p>
+        <p class="price-desc">Perfect for small businesses and startups looking to establish a digital presence.</p>
+        <ul class="price-features">
+          <li>Landing page design</li>
+          <li>Brand guidelines</li>
+          <li>SEO optimization</li>
+          <li>2 revision rounds</li>
+          <li class="off">Custom development</li>
+          <li class="off">Priority support</li>
+        </ul>
+        <a href="#contact" onclick="openProjectChat(event)" class="btn-plan outline">Get Started</a>
+        <span class="pop-badge">Most Popular</span>
+        <p class="price-plan">Standard</p>
+        <div class="price-amount"><sup>₹</sup><span id="p2">35,000</span></div>
+        <p class="price-period">per project / month</p>
+        <p class="price-desc">Ideal for growing businesses that need a complete digital overhaul and ongoing support.</p>
+        <ul class="price-features">
+          <li>Full website design & dev</li>
+          <li>Complete brand identity</li>
+          <li>Marketing strategy</li>
+          <li>Unlimited revisions</li>
+          <li>Custom integrations</li>
+          <li class="off">Dedicated team</li>
+        </ul>
+        <a href="#contact" onclick="openProjectChat(event)" class="btn-plan filled">Get Started</a>
+      </div>
+      <div class="pricing-card glass fade-up" style="transition-delay:.2s">
+        <p class="price-plan">Enterprise</p>
+        <div class="price-amount" style="font-size:36px;padding-top:8px">Custom</div>
+        <p class="price-period">tailored to your needs</p>
+        <p class="price-desc">Full-service agency partnership for established companies with complex requirements.</p>
+        <ul class="price-features">
+          <li>Everything in Growth</li>
+          <li>Dedicated team of 5+</li>
+          <li>24/7 priority support</li>
+          <li>SLA guarantee</li>
+          <li>Monthly reporting</li>
+          <li>Strategic consulting</li>
+        </ul>
+        <a href="#contact" onclick="openProjectChat(event)" class="btn-plan outline">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-inner">
+    <span class="section-badge fade-up">Testimonials</span>
+    <h2 class="section-title fade-up">What our <span class="grad2-text">clients say</span></h2>
+    <div class="testi-grid">
+      <div class="testi-card fade-up">
+        <div class="testi-stars"><span>★★★★★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">HYTRIX completely transformed our online presence. The team delivered beyond expectations — our conversions jumped 180% in the first month alone.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SR</div>
+          <div><p class="testi-name">Sarah Robertson</p><p class="testi-role">CEO, NexusFlow</p></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:.1s">
+        <div class="testi-stars"><span>★★★★★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">The attention to detail is incredible. Every pixel, every interaction feels deliberate and polished. Our users can't stop complimenting the new design.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:var(--grad2)">MK</div>
+          <div><p class="testi-name">Marcus Kim</p><p class="testi-role">Founder, Orbital SaaS</p></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:.2s">
+        <div class="testi-stars"><span>★★★★★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Working with HYTRIX felt like having an in-house team that deeply cared. They hit every deadline and the final product was phenomenal.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#ff6b6b,#fbbf24)">AL</div>
+          <div><p class="testi-name">Ava Lichtenstein</p><p class="testi-role">CMO, Zenith Retail</p></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:.1s">
+        <div class="testi-stars"><span>★★★★★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Our mobile app went from concept to launch in 8 weeks. The UX is intuitive, the performance is blazing, and user retention is up 240%.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#00e5c0,#0891b2)">JP</div>
+          <div><p class="testi-name">James Park</p><p class="testi-role">CTO, Luminary Tech</p></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:.2s">
+        <div class="testi-stars"><span>★★★★★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">The branding work HYTRIX delivered is timeless. Every element of our identity system communicates exactly who we are. Pure craft.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#6c63ff,#a855f7)">ND</div>
+          <div><p class="testi-name">Nina Delacroix</p><p class="testi-role">Brand Director, Solstice</p></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:.3s">
+        <div class="testi-stars"><span>★★★★★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">ROI-obsessed marketers who actually deliver. Our paid campaigns are profitable from week one. HYTRIX is a true growth partner.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#ff6b6b,#6c63ff)">TC</div>
+          <div><p class="testi-name">Tyler Chen</p><p class="testi-role">Growth Lead, Vertex AI</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-inner">
+    <div class="faq-layout">
+      <div>
+        <span class="section-badge slide-left">FAQ</span>
+        <h2 class="section-title slide-left" style="transition-delay:.1s">Got <span class="grad-text">questions?</span><br>We've got answers.</h2>
+        <p class="section-sub slide-left" style="transition-delay:.2s">Everything you need to know about working with HYTRIX.</p>
+        <div style="margin-top:40px" class="slide-left" style="transition-delay:.3s">
+          <button onclick="openAskChat()" class="btn-primary" style="display:inline-block">Ask us anything →</button>
+        </div>
+      </div>
+      <div class="faq-list fade-up">
+        <div class="faq-item open">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>How long does a typical project take?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a"><p>Project timelines vary by scope. A landing page takes 1–2 weeks. A full brand identity with website typically takes 6–10 weeks. Complex web apps or platforms range from 3–6 months. We'll give you a detailed timeline during our kickoff call.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>What's your design and development process?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a"><p>We follow a 5-phase process: Discovery → Strategy → Design → Development → Launch & Support. Each phase has clear deliverables and client checkpoints. You're always in the loop, never in the dark.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Do you offer ongoing support after launch?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a"><p>Absolutely. We offer monthly retainer packages that include maintenance, updates, performance monitoring, and ongoing design/dev work. Many clients keep us on long-term as their digital partner.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Can you work with our existing tech stack?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a"><p>Yes. Our engineers are proficient across React, Next.js, Vue, Node, Python, and more. We'll assess your current stack and either build within it or recommend upgrades that make sense for your goals.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>How do revisions and feedback work?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a"><p>Starter plans include 2 revision rounds per milestone. Growth and Enterprise plans include unlimited revisions. We use collaborative tools (Figma, Linear) so feedback is streamlined and nothing gets lost.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>What payment terms do you offer?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a"><p>We typically require 50% upfront and 50% on delivery for project work. For retainers, we bill monthly in advance. We accept bank transfer, credit card, and crypto. Payment plans are available for larger projects.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div style="max-width:640px">
+      <span class="section-badge slide-left">Contact</span>
+      <h2 class="section-title slide-left" style="transition-delay:.1s">Let's build<br>something <span class="grad2-text">great</span></h2>
+      <p class="section-sub slide-left" style="transition-delay:.2s">Tell us about your project and we'll get back to you within 24 hours with a custom proposal.</p>
+    </div>
+    <div class="contact-info" style="margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px">
+      <div class="contact-item fade-in">
+        <div class="contact-icon">📧</div>
+        <div><p class="contact-label">Email</p><p class="contact-val">hytrixweb@gmail.com</p></div>
+      </div>
+      <div class="contact-item fade-in" style="transition-delay:.1s">
+        <div class="contact-icon">📞</div>
+        <div><p class="contact-label">Phone</p><p class="contact-val">+91 6380319717</p></div>
+      </div>
+      <div class="contact-item fade-in" style="transition-delay:.2s">
+        <div class="contact-icon">📍</div>
+        <div><p class="contact-label">Studio</p><p class="contact-val">Tamil Nadu, India</p></div>
+      </div>
+      <div class="contact-item fade-in" style="transition-delay:.3s">
+        <div class="contact-icon">⏱️</div>
+        <div><p class="contact-label">Response Time</p><p class="contact-val">Within 24 hours</p></div>
+      </div>
+    </div>
+    <div class="fade-up" style="margin-top:48px">
+      <a href="#" onclick="openProjectChat(event)" class="btn-primary" style="display:inline-block">Start a Project →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">HY<span class="neon">TR</span>IX</div>
+        <p>Crafting digital experiences that leave a mark. We're not just an agency — we're your growth partner.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <a href="#services">Brand Identity</a>
+        <a href="#services">Web Development</a>
+        <a href="#services">UI/UX Design</a>
+        <a href="#services">Mobile Apps</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#hero">About Us</a>
+        <a href="#portfolio">Our Work</a>
+        <a href="mailto:hytrixweb@gmail.com">Careers</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="mailto:hytrixweb@gmail.com">hytrixweb@gmail.com</a>
+        <a href="tel:+916380319717">+91 6380319717</a>
+        <a href="https://maps.google.com/?q=Tamil+Nadu+India" target="_blank" rel="noopener">Tamil Nadu, India</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 HYTRIX Agency. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#" onclick="showLegal('privacy');return false;">Privacy Policy</a>
+        <a href="#" onclick="showLegal('terms');return false;">Terms of Service</a>
+        <a href="#" onclick="showLegal('cookies');return false;">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WORK SHOWCASE MODAL -->
+<div id="workShowcaseModal" style="display:none;position:fixed;inset:0;z-index:9100;background:rgba(0,0,0,.88);backdrop-filter:blur(12px);align-items:center;justify-content:center;padding:20px">
+  <div style="background:#0d1018;border:1px solid rgba(108,99,255,.3);border-radius:24px;width:100%;max-width:900px;max-height:90vh;overflow-y:auto;animation:modalIn .35s cubic-bezier(.34,1.56,.64,1)">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:24px 28px;border-bottom:1px solid rgba(255,255,255,.07);position:sticky;top:0;background:#0d1018;z-index:10">
+      <div>
+        <div style="font-family:var(--font-display);font-size:22px;font-weight:800;letter-spacing:-.5px">Our Work</div>
+        <div style="font-size:13px;color:var(--text3);margin-top:2px">Click any project to see it live</div>
+      </div>
+      <button onclick="closeWorkShowcase()" style="width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:var(--text2);font-size:16px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s" onmouseover="this.style.background='rgba(255,107,107,.2)';this.style.color='#ff6b6b'" onmouseout="this.style.background='rgba(255,255,255,.07)';this.style.color='var(--text2)'">✕</button>
+    </div>
+    <div style="padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div onclick="closeWorkShowcase();openDemo('fintech')" style="border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.07);cursor:pointer;background:var(--bg3);transition:all .3s" onmouseover="this.style.borderColor='rgba(108,99,255,.5)';this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)';this.style.transform='translateY(0)'">
+        <div style="height:160px;background:linear-gradient(135deg,#0a1628,#0d2137);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:20px">
+          <div style="width:100%"><div style="font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent3);opacity:.7;margin-bottom:10px">Fintech Dashboard</div><div style="background:rgba(0,229,192,.08);border:1px solid rgba(0,229,192,.15);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:6px"><div style="height:6px;background:rgba(0,229,192,.4);border-radius:3px;width:60%"></div><div style="height:4px;background:rgba(255,255,255,.1);border-radius:3px;width:40%"></div><div style="height:4px;background:rgba(255,255,255,.07);border-radius:3px;width:70%"></div></div></div>
+          <div style="position:absolute;top:12px;right:14px;background:rgba(108,99,255,.2);border:1px solid rgba(108,99,255,.3);border-radius:100px;padding:3px 10px;font-size:11px;font-weight:600;color:var(--accent)">Live Demo ↗</div>
+        </div>
+        <div style="padding:16px 18px"><div style="font-family:var(--font-display);font-size:15px;font-weight:700;margin-bottom:4px">Fintech Dashboard UI</div><div style="font-size:12px;color:var(--text3)">Web Development · 2024</div></div>
+      </div>
+      <div onclick="closeWorkShowcase();openDemo('saas')" style="border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.07);cursor:pointer;background:var(--bg3);transition:all .3s" onmouseover="this.style.borderColor='rgba(108,99,255,.5)';this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)';this.style.transform='translateY(0)'">
+        <div style="height:160px;background:linear-gradient(135deg,#0a160a,#0d200d);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:20px">
+          <div style="width:100%"><div style="display:flex;gap:5px;margin-bottom:10px"><span style="width:9px;height:9px;border-radius:50%;background:#ff6b6b;display:block"></span><span style="width:9px;height:9px;border-radius:50%;background:#fbbf24;display:block"></span><span style="width:9px;height:9px;border-radius:50%;background:var(--accent3);display:block"></span></div><div style="font-size:11px;color:var(--accent3);font-family:monospace;opacity:.7">const hytrix = () => {</div><div style="font-size:11px;color:var(--accent);font-family:monospace;opacity:.7;padding-left:12px">return magic()</div><div style="font-size:11px;color:var(--accent3);font-family:monospace;opacity:.7">}</div></div>
+          <div style="position:absolute;top:12px;right:14px;background:rgba(108,99,255,.2);border:1px solid rgba(108,99,255,.3);border-radius:100px;padding:3px 10px;font-size:11px;font-weight:600;color:var(--accent)">Live Demo ↗</div>
+        </div>
+        <div style="padding:16px 18px"><div style="font-family:var(--font-display);font-size:15px;font-weight:700;margin-bottom:4px">SaaS Platform Build</div><div style="font-size:12px;color:var(--text3)">Full Stack Dev · 2025</div></div>
+      </div>
+      <div onclick="closeWorkShowcase();openDemo('velo')" style="border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.07);cursor:pointer;background:var(--bg3);transition:all .3s" onmouseover="this.style.borderColor='rgba(108,99,255,.5)';this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)';this.style.transform='translateY(0)'">
+        <div style="height:160px;background:linear-gradient(135deg,#1a0a18,#2a0a1a);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden">
+          <div style="text-align:center;padding:20px"><div style="font-family:var(--font-display);font-size:44px;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">2.4M</div><div style="font-size:11px;color:var(--text3)">Impressions</div><div style="height:5px;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent2));margin-top:14px;width:120px"></div></div>
+          <div style="position:absolute;top:12px;right:14px;background:rgba(108,99,255,.2);border:1px solid rgba(108,99,255,.3);border-radius:100px;padding:3px 10px;font-size:11px;font-weight:600;color:var(--accent)">Live Demo ↗</div>
+        </div>
+        <div style="padding:16px 18px"><div style="font-family:var(--font-display);font-size:15px;font-weight:700;margin-bottom:4px">VELO Growth Campaign</div><div style="font-size:12px;color:var(--text3)">Digital Marketing · 2024</div></div>
+      </div>
+      <div onclick="closeWorkShowcase();openDemo('nexus')" style="border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.07);cursor:pointer;background:var(--bg3);transition:all .3s" onmouseover="this.style.borderColor='rgba(108,99,255,.5)';this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)';this.style.transform='translateY(0)'">
+        <div style="height:160px;background:linear-gradient(135deg,#100a20,#1a0a28);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden">
+          <div style="text-align:center;padding:20px"><div style="width:64px;height:64px;border-radius:50%;background:var(--grad);margin:0 auto;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:22px;font-weight:800;color:#fff">N</div><div style="font-family:var(--font-display);font-size:14px;font-weight:700;margin-top:10px;letter-spacing:2px;text-transform:uppercase;color:var(--text2)">NEXUS</div></div>
+          <div style="position:absolute;top:12px;right:14px;background:rgba(108,99,255,.2);border:1px solid rgba(108,99,255,.3);border-radius:100px;padding:3px 10px;font-size:11px;font-weight:600;color:var(--accent)">Live Demo ↗</div>
+        </div>
+        <div style="padding:16px 18px"><div style="font-family:var(--font-display);font-size:15px;font-weight:700;margin-bottom:4px">NEXUS Brand Identity</div><div style="font-size:12px;color:var(--text3)">Brand Design · 2024</div></div>
+      </div>
+    </div>
+    <div style="padding:0 28px 28px;text-align:center">
+      <a href="#contact" onclick="closeWorkShowcase()" class="btn-primary" style="display:inline-block">Start Your Project →</a>
+    </div>
+  </div>
+</div>
+
+<!-- WHATSAPP CTA -->
+<div class="whatsapp-cta">
+  <div class="whatsapp-bubble">Chat with us!</div>
+  <a href="https://wa.me/916380319717" class="whatsapp-btn" aria-label="WhatsApp">💬</a>
+</div>
+
+<script>
+// CURSOR
+const cursor=document.getElementById('cursor'),follower=document.getElementById('cursor-follower');
+let mx=0,my=0,fx=0,fy=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cursor.style.left=mx+'px';cursor.style.top=my+'px'});
+function animFollower(){fx+=(mx-fx)*.12;fy+=(my-fy)*.12;follower.style.left=fx+'px';follower.style.top=fy+'px';requestAnimationFrame(animFollower)}
+animFollower();
+document.querySelectorAll('a,button,.service-card,.port-item,.faq-q').forEach(el=>{el.addEventListener('mouseenter',()=>{follower.style.transform='translate(-50%,-50%) scale(1.6)';follower.style.borderColor='rgba(108,99,255,.6)'});el.addEventListener('mouseleave',()=>{follower.style.transform='translate(-50%,-50%) scale(1)';follower.style.borderColor='rgba(108,99,255,.4)'})});
+
+// NAVBAR SCROLL
+window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>60)});
+
+// MOBILE MENU
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+function closeMenu(){document.getElementById('mobileMenu').classList.remove('open')}
+
+// SCROLL ANIMATIONS
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible')}})},{threshold:.1,rootMargin:'0px 0px -60px 0px'});
+document.querySelectorAll('.fade-up,.fade-in,.slide-left').forEach(el=>observer.observe(el));
+// Trigger hero elements immediately
+setTimeout(()=>{document.querySelectorAll('#hero .fade-up').forEach((el,i)=>{setTimeout(()=>el.classList.add('visible'),i*100)})},100);
+
+// PORTFOLIO FILTER
+function filterPort(btn,cat){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.port-item').forEach(item=>{
+    const show=cat==='all'||item.dataset.cat===cat;
+    item.style.opacity=show?'1':'0.2';
+    item.style.transform=show?'':'scale(.95)';
+    item.style.transition='all .3s';
+  });
+}
+
+// FAQ TOGGLE
+function toggleFaq(q){
+  const item=q.parentElement;
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!isOpen)item.classList.add('open');
+}
+
+// PRICING TOGGLE
+const prices={monthly:{p1:'3,999',p2:'35,000'},annual:{p1:'3,199',p2:'28,000'}};
+function toggleBilling(){
+  const annual=document.getElementById('billingToggle').checked;
+  const tier=annual?'annual':'monthly';
+  document.getElementById('p1').textContent=prices[tier].p1;
+  document.getElementById('p2').textContent=prices[tier].p2;
+}
+
+// FORM SUBMIT
+function submitForm(btn){
+  const orig=btn.textContent;
+  btn.textContent='Sending…';btn.disabled=true;btn.style.opacity='.7';
+  setTimeout(()=>{btn.textContent='✓ Message Sent!';btn.style.background='linear-gradient(135deg,#059669,#10b981)';
+  setTimeout(()=>{btn.textContent=orig;btn.disabled=false;btn.style.opacity='1';btn.style.background=''},3000)},1500);
+}
+
+// DEMO MODAL
+const demos={
+  nexus:{
+    title:'NEXUS Brand Identity — Live Preview',
+    html:`
+    <div style="padding:28px;display:flex;flex-direction:column;gap:24px">
+      <!-- Brand Header -->
+      <div style="background:linear-gradient(135deg,#1a0a2e,#16213e);border-radius:16px;padding:36px;text-align:center;position:relative;overflow:hidden">
+        <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(108,99,255,.2),transparent 70%)"></div>
+        <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,#6c63ff,#ff6b6b);margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:28px;font-weight:800;color:#fff;position:relative">N</div>
+        <div style="font-family:var(--font-display);font-size:32px;font-weight:800;letter-spacing:-1px;color:#fff;position:relative">NEXUS</div>
+        <div style="font-size:13px;color:rgba(255,255,255,.4);letter-spacing:4px;text-transform:uppercase;position:relative;margin-top:4px">Innovation Studio</div>
+      </div>
+      <!-- Color Palette -->
+      <div>
+        <p style="font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--text3);margin-bottom:12px">Brand Colors</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          ${[['#6c63ff','Primary'],['#ff6b6b','Accent'],['#00e5c0','Teal'],['#1a0a2e','Dark'],['#f0f2f8','Light']].map(([c,n])=>`<div style="text-align:center"><div style="width:56px;height:56px;border-radius:12px;background:${c};margin-bottom:6px;border:1px solid rgba(255,255,255,.1)"></div><div style="font-size:11px;color:var(--text3)">${n}</div><div style="font-size:10px;color:var(--text3);font-family:monospace">${c}</div></div>`).join('')}
+        </div>
+      </div>
+      <!-- Typography -->
+      <div style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:20px">
+        <p style="font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--text3);margin-bottom:16px">Typography System</p>
+        <div style="font-family:var(--font-display);font-size:40px;font-weight:800;color:#fff;letter-spacing:-1px">Display Heading</div>
+        <div style="font-family:var(--font-display);font-size:24px;font-weight:600;color:rgba(255,255,255,.7);margin-top:8px">Section Title — Syne 600</div>
+        <div style="font-size:15px;color:var(--text2);margin-top:8px;line-height:1.7">Body text uses DM Sans for excellent readability across all screen sizes and contexts.</div>
+      </div>
+      <!-- Logo Variants -->
+      <div>
+        <p style="font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--text3);margin-bottom:12px">Logo Variants</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px">
+          <div style="background:#0d1018;border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:20px;text-align:center">
+            <div style="font-family:var(--font-display);font-size:20px;font-weight:800;background:linear-gradient(135deg,#6c63ff,#ff6b6b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">NEXUS</div>
+            <div style="font-size:10px;color:var(--text3);margin-top:6px">Dark BG</div>
+          </div>
+          <div style="background:#f0f2f8;border-radius:12px;padding:20px;text-align:center">
+            <div style="font-family:var(--font-display);font-size:20px;font-weight:800;color:#1a0a2e">NEXUS</div>
+            <div style="font-size:10px;color:#888;margin-top:6px">Light BG</div>
+          </div>
+          <div style="background:linear-gradient(135deg,#6c63ff,#ff6b6b);border-radius:12px;padding:20px;text-align:center">
+            <div style="font-family:var(--font-display);font-size:20px;font-weight:800;color:#fff">NEXUS</div>
+            <div style="font-size:10px;color:rgba(255,255,255,.6);margin-top:6px">Gradient BG</div>
+          </div>
+        </div>
+      </div>
+    </div>`
+  },
+  fintech:{
+    title:'Fintech Dashboard — Interactive Demo',
+    html:`
+    <div style="padding:0">
+      <!-- Dashboard Nav -->
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 24px;background:rgba(0,229,192,.04);border-bottom:1px solid rgba(0,229,192,.1)">
+        <div style="display:flex;align-items:center;gap:24px">
+          <span style="font-family:var(--font-display);font-size:16px;font-weight:800;color:#00e5c0">FlowPay</span>
+          <div class="demo-nav">
+            <button class="active" onclick="fintechTab(this,'overview')">Overview</button>
+            <button onclick="fintechTab(this,'transactions')">Transactions</button>
+            <button onclick="fintechTab(this,'analytics')">Analytics</button>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#00e5c0,#6c63ff);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff">A</div>
+        </div>
+      </div>
+      <!-- Dashboard Body -->
+      <div id="fintechBody" style="padding:24px">
+        <!-- Overview Tab -->
+        <div id="tab-overview">
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px">
+            ${[['₹2,48,500','Total Balance','↑ 12.4%'],['₹84,200','Monthly Income','↑ 8.1%'],['₹31,400','Expenses','↓ 3.2%'],['₹52,800','Net Savings','↑ 18.9%']].map(([v,l,c])=>`<div class="dash-card"><div class="dash-stat" style="font-size:20px">${v}</div><div class="dash-label">${l}</div><div class="dash-up">${c}</div></div>`).join('')}
+          </div>
+          <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:14px">
+            <div class="dash-card">
+              <div style="font-size:13px;font-weight:600;margin-bottom:16px">Spending by Category</div>
+              ${[['Housing','#6c63ff',68],['Food & Dining','#00e5c0',45],['Transport','#ff6b6b',30],['Entertainment','#fbbf24',20],['Health','#a78bfa',15]].map(([l,c,w])=>`<div style="margin-bottom:12px"><div style="display:flex;justify-content:space-between;font-size:12px;color:var(--text2);margin-bottom:4px"><span>${l}</span><span>${w}%</span></div><div class="bar-track"><div class="bar-fill" style="width:${w}%;background:${c}"></div></div></div>`).join('')}
+            </div>
+            <div class="dash-card">
+              <div style="font-size:13px;font-weight:600;margin-bottom:16px">Recent Transactions</div>
+              ${[['Netflix','Subscription','−₹649','#ff6b6b'],['Salary','Income','+₹85,000','#10b981'],['Swiggy','Food','−₹420','#ff6b6b'],['Amazon','Shopping','−₹2,399','#ff6b6b'],['Freelance','Income','+₹15,000','#10b981']].map(([n,t,a,c])=>`<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.04)"><div><div style="font-size:13px;font-weight:500">${n}</div><div style="font-size:11px;color:var(--text3)">${t}</div></div><div style="font-size:13px;font-weight:600;color:${c}">${a}</div></div>`).join('')}
+            </div>
+          </div>
+        </div>
+        <!-- Transactions Tab -->
+        <div id="tab-transactions" style="display:none">
+          <div style="display:flex;gap:12px;margin-bottom:16px">
+            <input placeholder="Search transactions…" style="flex:1;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:8px;padding:10px 14px;color:var(--text);font-size:13px;outline:none" />
+            <select style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:8px;padding:10px 14px;color:var(--text2);font-size:13px;outline:none"><option>All Types</option><option>Income</option><option>Expenses</option></select>
+          </div>
+          <div class="dash-card" style="padding:0;overflow:hidden">
+            <table style="width:100%;border-collapse:collapse;font-size:13px">
+              <thead><tr style="border-bottom:1px solid rgba(255,255,255,.07)">${['Date','Merchant','Category','Amount','Status'].map(h=>`<th style="padding:12px 16px;text-align:left;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--text3)">${h}</th>`).join('')}</tr></thead>
+              <tbody>
+              ${[['May 20','Netflix','Subscription','−₹649','Completed'],['May 19','HDFC Bank','Salary','+₹85,000','Completed'],['May 18','Swiggy','Food & Dining','−₹420','Completed'],['May 17','Amazon','Shopping','−₹2,399','Completed'],['May 16','Upwork','Freelance','+₹15,000','Processing'],['May 15','BigBasket','Grocery','−₹1,840','Completed']].map(([d,m,c,a,s])=>`<tr style="border-bottom:1px solid rgba(255,255,255,.04)"><td style="padding:12px 16px;color:var(--text3)">${d}</td><td style="padding:12px 16px;font-weight:500">${m}</td><td style="padding:12px 16px"><span class="tag" style="background:rgba(108,99,255,.12);color:#a78bfa">${c}</span></td><td style="padding:12px 16px;font-weight:600;color:${a.includes('+')?'#10b981':'#ff6b6b'}">${a}</td><td style="padding:12px 16px"><span class="tag" style="background:${s==='Completed'?'rgba(16,185,129,.12)':'rgba(251,191,36,.12)'};color:${s==='Completed'?'#10b981':'#fbbf24'}">${s}</span></td></tr>`).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <!-- Analytics Tab -->
+        <div id="tab-analytics" style="display:none">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+            <div class="dash-card">
+              <div style="font-size:13px;font-weight:600;margin-bottom:16px">Monthly Revenue</div>
+              <div style="display:flex;align-items:flex-end;gap:8px;height:100px">
+                ${[40,65,45,80,60,95,70,100,75,88,92,85].map((h,i)=>`<div style="flex:1;background:linear-gradient(to top,#6c63ff,rgba(108,99,255,.3));height:${h}%;border-radius:4px 4px 0 0;opacity:${i===11?1:.6};transition:opacity .2s" title="Month ${i+1}"></div>`).join('')}
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--text3);margin-top:6px"><span>Jan</span><span>Jun</span><span>Dec</span></div>
+            </div>
+            <div class="dash-card">
+              <div style="font-size:13px;font-weight:600;margin-bottom:16px">Savings Goal</div>
+              <div style="position:relative;width:120px;height:120px;margin:0 auto">
+                <svg viewBox="0 0 120 120" style="transform:rotate(-90deg)">
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="12"/>
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="url(#sg)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${2*Math.PI*50}" stroke-dashoffset="${2*Math.PI*50*(1-.72)}"/>
+                  <defs><linearGradient id="sg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6c63ff"/><stop offset="100%" stop-color="#00e5c0"/></linearGradient></defs>
+                </svg>
+                <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center"><span style="font-family:var(--font-display);font-size:22px;font-weight:800">72%</span><span style="font-size:10px;color:var(--text3)">of goal</span></div>
+              </div>
+              <div style="text-align:center;margin-top:12px;font-size:13px;color:var(--text2)">₹3,60,000 / ₹5,00,000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>`
+  },
+  velo:{
+    title:'VELO Growth Campaign — Analytics Dashboard',
+    html:`
+    <div style="padding:24px;display:flex;flex-direction:column;gap:20px">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">
+        ${[['2.4M','Total Impressions','↑ 142%'],['84K','Clicks','↑ 89%'],['12.4%','CTR','↑ 3.2%'],['₹18.40','Avg CPC','↓ 24%']].map(([v,l,c])=>`<div class="dash-card" style="background:linear-gradient(135deg,rgba(255,107,107,.08),rgba(108,99,255,.05))"><div class="dash-stat" style="background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:24px">${v}</div><div class="dash-label">${l}</div><div class="dash-up">${c}</div></div>`).join('')}
+      </div>
+      <!-- Channel Performance -->
+      <div class="dash-card">
+        <div style="font-size:13px;font-weight:600;margin-bottom:16px">Channel Performance</div>
+        ${[['Google Ads','#6c63ff',88,'₹4.2L spent'],['Meta Ads','#ff6b6b',72,'₹2.8L spent'],['Instagram','#f59e0b',65,'₹1.9L spent'],['YouTube','#10b981',45,'₹1.1L spent'],['LinkedIn','#3b82f6',30,'₹0.6L spent']].map(([c,col,w,s])=>`<div style="display:flex;align-items:center;gap:12px;margin-bottom:12px"><div style="width:100px;font-size:13px;color:var(--text2)">${c}</div><div style="flex:1"><div class="bar-track"><div class="bar-fill" style="width:${w}%;background:${col}"></div></div></div><div style="width:80px;text-align:right;font-size:12px;color:var(--text3)">${s}</div></div>`).join('')}
+      </div>
+      <!-- Weekly trend -->
+      <div class="dash-card">
+        <div style="font-size:13px;font-weight:600;margin-bottom:16px">Weekly Impressions Trend</div>
+        <div style="display:flex;align-items:flex-end;gap:6px;height:80px">
+          ${[30,45,40,70,55,90,80,100,75,95,88,92,85,98].map((h,i)=>`<div style="flex:1;border-radius:3px 3px 0 0;height:${h}%;background:linear-gradient(to top,#ff6b6b,rgba(108,99,255,.6))"></div>`).join('')}
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--text3);margin-top:6px"><span>Week 1</span><span>Week 7</span><span>Week 14</span></div>
+      </div>
+      <!-- Audience -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+        <div class="dash-card">
+          <div style="font-size:13px;font-weight:600;margin-bottom:12px">Top Audience Segments</div>
+          ${[['18–24 yrs','34%','#6c63ff'],['25–34 yrs','41%','#ff6b6b'],['35–44 yrs','17%','#00e5c0'],['45+ yrs','8%','#fbbf24']].map(([a,p,c])=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.04)"><div style="display:flex;align-items:center;gap:8px"><div style="width:8px;height:8px;border-radius:50%;background:${c}"></div><span style="font-size:13px;color:var(--text2)">${a}</span></div><span style="font-size:13px;font-weight:600;color:${c}">${p}</span></div>`).join('')}
+        </div>
+        <div class="dash-card">
+          <div style="font-size:13px;font-weight:600;margin-bottom:12px">Campaign ROI</div>
+          <div style="text-align:center;padding:16px 0">
+            <div style="font-family:var(--font-display);font-size:48px;font-weight:800;background:var(--grad2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">4.8x</div>
+            <div style="font-size:13px;color:var(--text2);margin-top:4px">Return on Ad Spend</div>
+            <div style="font-size:12px;color:#10b981;margin-top:8px">↑ vs 1.9x industry avg</div>
+          </div>
+        </div>
+      </div>
+    </div>`
+  },
+  saas:{
+    title:'SaaS Platform — Live Demo',
+    html:`
+    <div style="padding:0">
+      <div style="display:flex;height:calc(90vh - 130px);min-height:400px">
+        <!-- Sidebar -->
+        <div style="width:200px;background:rgba(0,0,0,.2);border-right:1px solid rgba(255,255,255,.06);padding:16px;flex-shrink:0;display:flex;flex-direction:column;gap:4px">
+          <div style="font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--text3);padding:8px 10px;margin-bottom:4px">Main Menu</div>
+          ${[['🏠','Dashboard',true],['📊','Analytics',false],['👥','Users',false],['📦','Products',false],['💬','Messages',false],['⚙️','Settings',false]].map(([i,l,a])=>`<div onclick="saasNav(this,'${l}')" style="display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:8px;font-size:13px;cursor:pointer;background:${a?'rgba(108,99,255,.15)':'transparent'};color:${a?'var(--accent)':'var(--text2)'};transition:all .2s">${i} ${l}</div>`).join('')}
+          <div style="flex:1"></div>
+          <div style="display:flex;align-items:center;gap:8px;padding:10px;border-top:1px solid rgba(255,255,255,.06)">
+            <div style="width:28px;height:28px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#fff">JD</div>
+            <div><div style="font-size:12px;font-weight:500">John Doe</div><div style="font-size:10px;color:var(--text3)">Admin</div></div>
+          </div>
+        </div>
+        <!-- Main Content -->
+        <div style="flex:1;overflow-y:auto;padding:20px">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px">
+            <div>
+              <div id="saasPageTitle" style="font-family:var(--font-display);font-size:20px;font-weight:700">Dashboard</div>
+              <div style="font-size:12px;color:var(--text3);margin-top:2px">Welcome back, John 👋</div>
+            </div>
+            <div style="display:flex;gap:8px">
+              <button style="padding:8px 16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:8px;color:var(--text2);font-size:13px;cursor:pointer">Export</button>
+              <button style="padding:8px 16px;background:var(--grad);border-radius:8px;color:#fff;font-size:13px;font-weight:600;cursor:pointer">+ New</button>
+            </div>
+          </div>
+          <!-- KPI Row -->
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px">
+            ${[['₹4.2L','MRR','↑ 23%'],['1,284','Active Users','↑ 12%'],['94.2%','Uptime','Excellent'],['48ms','Avg Response','↓ 12ms']].map(([v,l,c])=>`<div class="dash-card" style="padding:14px"><div style="font-family:var(--font-display);font-size:22px;font-weight:800">${v}</div><div class="dash-label">${l}</div><div class="dash-up">${c}</div></div>`).join('')}
+          </div>
+          <!-- User Table -->
+          <div class="dash-card" style="padding:0;overflow:hidden">
+            <div style="padding:14px 16px;border-bottom:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:space-between">
+              <span style="font-size:13px;font-weight:600">Recent Users</span>
+              <input placeholder="Search…" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:6px;padding:6px 10px;color:var(--text);font-size:12px;outline:none;width:160px" />
+            </div>
+            <table style="width:100%;border-collapse:collapse;font-size:12px">
+              <thead><tr style="border-bottom:1px solid rgba(255,255,255,.06)">${['User','Plan','Status','MRR','Joined'].map(h=>`<th style="padding:10px 14px;text-align:left;font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--text3)">${h}</th>`).join('')}</tr></thead>
+              <tbody>
+              ${[['Arjun M.','Pro','Active','₹3,499','May 1'],['Priya S.','Starter','Active','₹999','May 3'],['Rahul K.','Enterprise','Active','₹12,999','Apr 28'],['Sneha P.','Pro','Trial','₹0','May 18'],['Vivek R.','Starter','Churned','₹0','Mar 12']].map(([n,p,s,m,d])=>`<tr style="border-bottom:1px solid rgba(255,255,255,.04);transition:background .2s" onmouseover="this.style.background='rgba(255,255,255,.02)'" onmouseout="this.style.background='transparent'"><td style="padding:10px 14px"><div style="display:flex;align-items:center;gap:8px"><div style="width:26px;height:26px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#fff">${n[0]}</div>${n}</div></td><td style="padding:10px 14px"><span class="tag" style="background:rgba(108,99,255,.12);color:#a78bfa">${p}</span></td><td style="padding:10px 14px"><span class="tag" style="background:${s==='Active'?'rgba(16,185,129,.12)':s==='Trial'?'rgba(251,191,36,.12)':'rgba(255,107,107,.12)'};color:${s==='Active'?'#10b981':s==='Trial'?'#fbbf24':'#ff6b6b'}">${s}</span></td><td style="padding:10px 14px;font-weight:600;color:${m==='₹0'?'var(--text3)':'var(--text)'}">${m}</td><td style="padding:10px 14px;color:var(--text3)">${d}</td></tr>`).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>`
+  }
+};
+
+function openWorkShowcase(e){
+  e.preventDefault();
+  document.getElementById('workShowcaseModal').style.display='flex';
+  document.body.style.overflow='hidden';
+}
+function closeWorkShowcase(){
+  document.getElementById('workShowcaseModal').style.display='none';
+  document.body.style.overflow='';
+}
+document.getElementById('workShowcaseModal').addEventListener('click',function(e){if(e.target===this)closeWorkShowcase()});
+
+function openDemo(key){
+  const d=demos[key];
+  document.getElementById('demoTitle').textContent=d.title;
+  document.getElementById('demoContent').innerHTML=d.html;
+  const modal=document.getElementById('demoModal');
+  modal.style.display='flex';
+  document.body.style.overflow='hidden';
+  // animate bars
+  setTimeout(()=>{document.querySelectorAll('.bar-fill').forEach(b=>{const w=b.style.width;b.style.width='0';setTimeout(()=>{b.style.width=w},50)})},100);
+}
+function closeDemo(){
+  document.getElementById('demoModal').style.display='none';
+  document.body.style.overflow='';
+}
+document.getElementById('demoModal').addEventListener('click',function(e){if(e.target===this)closeDemo()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDemo()});
+
+function fintechTab(btn,tab){
+  document.querySelectorAll('.demo-nav button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  ['overview','transactions','analytics'].forEach(t=>{
+    const el=document.getElementById('tab-'+t);
+    if(el)el.style.display=t===tab?'block':'none';
+  });
+}
+function saasNav(el,name){
+  el.parentElement.querySelectorAll('div[onclick]').forEach(d=>{d.style.background='transparent';d.style.color='var(--text2)'});
+  el.style.background='rgba(108,99,255,.15)';el.style.color='var(--accent)';
+  document.getElementById('saasPageTitle').textContent=name;
+}
+
+// COUNTER ANIMATION
+function animateCounter(el,target,suffix=''){
+  const num=parseInt(target.replace(/[^0-9]/g,''));
+  const hasK=target.includes(',');
+  let current=0;const duration=2000;const start=performance.now();
+  function step(now){
+    const progress=Math.min((now-start)/duration,1);
+    const ease=1-Math.pow(1-progress,3);
+    current=Math.round(ease*num);
+    el.textContent=(hasK?current.toLocaleString():current)+suffix;
+    if(progress<1)requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+const counterObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){
+    const nums=[{id:'n1',val:'200',suf:'+'},{id:'n2',val:'98',suf:'%'},{id:'n3',val:'8',suf:'+'},{id:'n4',val:'40',suf:'+'}];
+    document.querySelectorAll('.stat-num').forEach((el,i)=>{
+      const data=nums[i];if(data)animateCounter(el,data.val,data.suf);
+    });
+    counterObs.disconnect();
+  }});
+},{threshold:.5});
+const statsEl=document.querySelector('.hero-stats');
+if(statsEl)counterObs.observe(statsEl);
+</script>
+<!-- PROJECT CHAT MODAL -->
+<div id="projectChatModal" style="display:none;position:fixed;inset:0;z-index:9200;background:rgba(0,0,0,.88);backdrop-filter:blur(12px);align-items:center;justify-content:center;padding:20px">
+  <div style="background:#0d1018;border:1px solid rgba(108,99,255,.35);border-radius:24px;width:100%;max-width:560px;height:600px;display:flex;flex-direction:column;animation:modalIn .35s cubic-bezier(.34,1.56,.64,1);overflow:hidden">
+    <!-- Header -->
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid rgba(255,255,255,.07);flex-shrink:0">
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:13px;font-weight:800;color:#fff">H</div>
+        <div>
+          <div style="font-family:var(--font-display);font-size:14px;font-weight:700">HYTRIX Assistant</div>
+          <div style="display:flex;align-items:center;gap:5px;margin-top:1px"><span style="width:6px;height:6px;border-radius:50%;background:#10b981;display:block;animation:pulse 2s infinite"></span><span style="font-size:11px;color:#10b981">Online · Ready to help</span></div>
+        </div>
+      </div>
+      <button onclick="closeProjectChat()" style="width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:var(--text2);font-size:16px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s" onmouseover="this.style.background='rgba(255,107,107,.2)';this.style.color='#ff6b6b'" onmouseout="this.style.background='rgba(255,255,255,.07)';this.style.color='var(--text2)'">✕</button>
+    </div>
+    <!-- Messages -->
+    <div id="chatMessages" style="flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px;scroll-behavior:smooth"></div>
+    <!-- Input -->
+    <div style="padding:14px 16px;border-top:1px solid rgba(255,255,255,.07);flex-shrink:0;display:flex;gap:10px;align-items:flex-end">
+      <textarea id="chatInput" placeholder="Tell us about your project idea…" rows="1" onkeydown="chatKeydown(event)" oninput="autoResizeChat(this)" style="flex:1;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:11px 14px;color:var(--text);font:inherit;font-size:14px;outline:none;resize:none;max-height:100px;line-height:1.5;transition:border-color .2s" onfocus="this.style.borderColor='rgba(108,99,255,.5)'" onblur="this.style.borderColor='rgba(255,255,255,.1)'"></textarea>
+      <button onclick="sendChatMessage()" id="chatSendBtn" style="width:40px;height:40px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px;transition:all .2s;opacity:.5" disabled>↑</button>
+    </div>
+  </div>
+</div>
+
+<style>
+.chat-bubble{max-width:82%;padding:11px 15px;border-radius:16px;font-size:14px;line-height:1.6;animation:bubbleIn .25s ease}
+.chat-bubble.bot{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);color:var(--text);border-bottom-left-radius:4px;align-self:flex-start}
+.chat-bubble.user{background:linear-gradient(135deg,#6c63ff,#8b85ff);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.chat-bubble.typing{display:flex;gap:5px;align-items:center;padding:14px 18px}
+.typing-dot{width:7px;height:7px;border-radius:50%;background:var(--text3);animation:typingBounce 1.2s infinite}
+.typing-dot:nth-child(2){animation-delay:.2s}
+.typing-dot:nth-child(3){animation-delay:.4s}
+@keyframes typingBounce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-7px)}}
+@keyframes bubbleIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.chat-quick-btns{display:flex;flex-wrap:wrap;gap:7px;align-self:flex-start;max-width:90%}
+.chat-quick-btn{padding:7px 14px;border-radius:100px;border:1px solid rgba(108,99,255,.4);background:rgba(108,99,255,.1);color:var(--accent);font-size:13px;cursor:pointer;transition:all .2s;font-family:inherit}
+.chat-quick-btn:hover{background:rgba(108,99,255,.25);transform:translateY(-1px)}
+</style>
+
+<script>
+// PROJECT CHAT
+let chatHistory = [];
+let clientDetails = {};
+let detailsReady = false;
+
+// ─── Proxy endpoint ──────────────────────────────────────────────────────────
+// Works on both localhost (vercel dev) and production — always same-origin.
+const PROXY_ENDPOINT = '/api/chat';
+const WHATSAPP_NUMBER = '916380319717';
+const CONTACT_EMAIL   = 'hytrixweb@gmail.com'; // Replace with real email
+
+const systemPrompt = `You are HYTRIX's friendly project consultant chat on their agency website. Collect client project details through natural conversation.
+
+RULES:
+- Keep every reply SHORT (2-3 sentences max). Be warm, enthusiastic, professional.
+- Collect these details one or two at a time: Name, Project Type, Industry/Business, Main Goal, Timeline, Budget Range, Contact (email or phone).
+- Once you have all 7 details, reply with ONLY a JSON block in this exact format and nothing else:
+{"name":"...","project":"...","industry":"...","goal":"...","timeline":"...","budget":"...","contact":"..."}
+- For budget, if they say "not sure" write "To be discussed".
+- Do NOT include any text before or after the JSON when you have all details.
+- Use occasional emojis. Never make up prices.`;
+
+function openProjectChat(e) {
+  e.preventDefault();
+  document.getElementById('projectChatModal').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+  if (chatHistory.length === 0) {
+    setTimeout(() => showTypingThenMessage("Hey there! 👋 Excited you're here!\n\nFirst — what's your name?"), 400);
+  }
+}
+function closeProjectChat() {
+  document.getElementById('projectChatModal').style.display = 'none';
+  document.body.style.overflow = '';
+}
+document.getElementById('projectChatModal').addEventListener('click', function(e) { if (e.target === this) closeProjectChat(); });
+
+function addBubble(text, role) {
+  const msgs = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = 'chat-bubble ' + role;
+  div.innerHTML = text.replace(/\n/g, '<br>');
+  msgs.appendChild(div);
+  msgs.scrollTop = msgs.scrollHeight;
+  return div;
+}
+
+function addQuickReplies(options) {
+  const msgs = document.getElementById('chatMessages');
+  const wrap = document.createElement('div');
+  wrap.className = 'chat-quick-btns';
+  options.forEach(opt => {
+    const btn = document.createElement('button');
+    btn.className = 'chat-quick-btn';
+    btn.textContent = opt;
+    btn.onclick = () => {
+      wrap.remove();
+      addBubble(opt, 'user');
+      chatHistory.push({ role: 'user', content: opt });
+      getBotReply();
+    };
+    wrap.appendChild(btn);
+  });
+  msgs.appendChild(wrap);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function showTypingThenMessage(text, quickReplies) {
+  const msgs = document.getElementById('chatMessages');
+  const typing = document.createElement('div');
+  typing.className = 'chat-bubble bot typing';
+  typing.innerHTML = '<div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div>';
+  msgs.appendChild(typing);
+  msgs.scrollTop = msgs.scrollHeight;
+  const delay = Math.min(700 + text.length * 10, 2000);
+  setTimeout(() => {
+    typing.remove();
+    addBubble(text, 'bot');
+    chatHistory.push({ role: 'assistant', content: text });
+    if (quickReplies) addQuickReplies(quickReplies);
+  }, delay);
+}
+
+function buildSummaryCard(d) {
+  const msgs = document.getElementById('chatMessages');
+
+  // Summary card bubble
+  const card = document.createElement('div');
+  card.className = 'chat-bubble bot';
+  card.style.cssText = 'max-width:95%;padding:0;overflow:hidden;border:none;background:transparent';
+  card.innerHTML = `
+    <div style="background:rgba(108,99,255,.08);border:1px solid rgba(108,99,255,.25);border-radius:14px;overflow:hidden">
+      <div style="padding:12px 16px;background:rgba(108,99,255,.15);border-bottom:1px solid rgba(108,99,255,.2);font-family:var(--font-display);font-size:13px;font-weight:700;color:var(--accent)">📋 Project Brief Summary</div>
+      <div style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+        ${[['👤','Name',d.name],['🛠️','Project',d.project],['🏢','Industry',d.industry],['🎯','Goal',d.goal],['📅','Timeline',d.timeline],['💰','Budget',d.budget],['📬','Contact',d.contact]].map(([icon,label,val])=>`
+        <div style="display:flex;gap:8px;font-size:13px">
+          <span style="width:20px;flex-shrink:0">${icon}</span>
+          <span style="color:var(--text3);width:68px;flex-shrink:0">${label}</span>
+          <span style="color:var(--text);font-weight:500">${val}</span>
+        </div>`).join('')}
+      </div>
+    </div>`;
+  msgs.appendChild(card);
+
+  // Message bubble
+  addBubble("Perfect, I've got everything! 🎉\n\nSend this brief to the HYTRIX team right now:", 'bot');
+
+  // Action buttons
+  const btns = document.createElement('div');
+  btns.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap;align-self:flex-start;margin-top:2px';
+
+  const waText = encodeURIComponent(
+    `🚀 *New Project Brief from HYTRIX Website*\n\n` +
+    `👤 *Name:* ${d.name}\n` +
+    `🛠️ *Project:* ${d.project}\n` +
+    `🏢 *Industry:* ${d.industry}\n` +
+    `🎯 *Goal:* ${d.goal}\n` +
+    `📅 *Timeline:* ${d.timeline}\n` +
+    `💰 *Budget:* ${d.budget}\n` +
+    `📬 *Contact:* ${d.contact}`
+  );
+
+  const emailSubject = encodeURIComponent(`New Project Brief — ${d.name} (${d.project})`);
+  const emailBody = encodeURIComponent(
+    `New project brief submitted via HYTRIX website:\n\n` +
+    `Name: ${d.name}\nProject: ${d.project}\nIndustry: ${d.industry}\n` +
+    `Goal: ${d.goal}\nTimeline: ${d.timeline}\nBudget: ${d.budget}\nContact: ${d.contact}\n\n` +
+    `— Sent from HYTRIX Project Chat`
+  );
+
+  btns.innerHTML = `
+    <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${waText}" target="_blank"
+       style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;background:#25d366;border-radius:100px;font-size:13px;font-weight:700;color:#fff;text-decoration:none;transition:all .2s;box-shadow:0 4px 16px rgba(37,211,102,.35)"
+       onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 24px rgba(37,211,102,.45)'"
+       onmouseout="this.style.transform='';this.style.boxShadow='0 4px 16px rgba(37,211,102,.35)'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882l6.174-1.438A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.371l-.359-.213-3.666.854.87-3.584-.234-.369A9.818 9.818 0 1112 21.818z"/></svg>
+      Send via WhatsApp
+    </a>
+    <a href="mailto:${CONTACT_EMAIL}?subject=${emailSubject}&body=${emailBody}"
+       style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;background:var(--grad);border-radius:100px;font-size:13px;font-weight:700;color:#fff;text-decoration:none;transition:all .2s;box-shadow:0 4px 16px rgba(108,99,255,.3)"
+       onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 24px rgba(108,99,255,.45)'"
+       onmouseout="this.style.transform='';this.style.boxShadow='0 4px 16px rgba(108,99,255,.3)'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      Send via Email
+    </a>`;
+
+  msgs.appendChild(btns);
+  msgs.scrollTop = msgs.scrollHeight;
+
+  // Disable input
+  document.getElementById('chatInput').disabled = true;
+  document.getElementById('chatInput').placeholder = 'Brief sent! We\'ll be in touch soon 🎉';
+  document.getElementById('chatSendBtn').disabled = true;
+  document.getElementById('chatSendBtn').style.opacity = '.3';
+}
+
+async function getBotReply() {
+  const msgs = document.getElementById('chatMessages');
+  const typing = document.createElement('div');
+  typing.className = 'chat-bubble bot typing';
+  typing.innerHTML = '<div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div>';
+  msgs.appendChild(typing);
+  msgs.scrollTop = msgs.scrollHeight;
+
+  try {
+    const res = await fetch(PROXY_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: 'anthropic/claude-sonnet-4',
+        max_tokens: 500,
+        messages: [{ role: 'system', content: systemPrompt }, ...chatHistory]
+      })
+    });
+    const data = await res.json();
+    const reply = data.choices[0].message.content.trim();
+    typing.remove();
+
+    const jsonMatch = reply.match(/\{[\s\S]*\}/);
+    if (jsonMatch) {
+      try {
+        const details = JSON.parse(jsonMatch[0]);
+        chatHistory.push({ role: 'assistant', content: reply });
+        buildSummaryCard(details);
+        return;
+      } catch(e) {}
+    }
+
+    addBubble(reply, 'bot');
+    chatHistory.push({ role: 'assistant', content: reply });
+
+    if (chatHistory.length <= 3 && (reply.toLowerCase().includes('project') || reply.toLowerCase().includes('kind'))) {
+      addQuickReplies(["Website / Web App", "Mobile App", "Brand Identity", "Digital Marketing", "Full Package"]);
+    }
+    if (reply.toLowerCase().includes('budget') || reply.toLowerCase().includes('budget range')) {
+      addQuickReplies(["Under ₹10K", "₹10K–₹50K", "₹50K–₹1L", "₹1L+", "Not sure yet"]);
+    }
+    if (reply.toLowerCase().includes('timeline') || reply.toLowerCase().includes('when')) {
+      addQuickReplies(["ASAP", "1–2 months", "3–6 months", "Flexible"]);
+    }
+
+  } catch(err) {
+    typing.remove();
+    addBubble("Oops! Something went wrong. Please reach us at hytrixweb@gmail.com 🙏", 'bot');
+  }
+}
+function sendChatMessage() {
+  const input = document.getElementById('chatInput');
+  const text = input.value.trim();
+  if (!text || input.disabled) return;
+  input.value = '';
+  autoResizeChat(input);
+  document.getElementById('chatSendBtn').disabled = true;
+  document.getElementById('chatSendBtn').style.opacity = '.5';
+  addBubble(text, 'user');
+  chatHistory.push({ role: 'user', content: text });
+  getBotReply();
+}
+
+function chatKeydown(e) {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendChatMessage(); }
+}
+
+function autoResizeChat(el) {
+  el.style.height = 'auto';
+  el.style.height = Math.min(el.scrollHeight, 100) + 'px';
+  const btn = document.getElementById('chatSendBtn');
+  btn.disabled = !el.value.trim();
+  btn.style.opacity = el.value.trim() ? '1' : '.5';
+}
+</script>
+
+<!-- ASK US ANYTHING MODAL -->
+<div id="askChatModal" style="display:none;position:fixed;inset:0;z-index:9300;background:rgba(0,0,0,.88);backdrop-filter:blur(12px);align-items:center;justify-content:center;padding:20px">
+  <div style="background:#0d1018;border:1px solid rgba(0,229,192,.3);border-radius:24px;width:100%;max-width:560px;height:600px;display:flex;flex-direction:column;animation:modalIn .35s cubic-bezier(.34,1.56,.64,1);overflow:hidden">
+    <!-- Header -->
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid rgba(255,255,255,.07);flex-shrink:0">
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--grad2);display:flex;align-items:center;justify-content:center;font-size:18px">💬</div>
+        <div>
+          <div style="font-family:var(--font-display);font-size:14px;font-weight:700">Ask Us Anything</div>
+          <div style="display:flex;align-items:center;gap:5px;margin-top:1px"><span style="width:6px;height:6px;border-radius:50%;background:#00e5c0;display:block;animation:pulse 2s infinite"></span><span style="font-size:11px;color:#00e5c0">HYTRIX AI · Always on</span></div>
+        </div>
+      </div>
+      <button onclick="closeAskChat()" style="width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:var(--text2);font-size:16px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s" onmouseover="this.style.background='rgba(255,107,107,.2)';this.style.color='#ff6b6b'" onmouseout="this.style.background='rgba(255,255,255,.07)';this.style.color='var(--text2)'">✕</button>
+    </div>
+    <!-- Messages -->
+    <div id="askMessages" style="flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px;scroll-behavior:smooth"></div>
+    <!-- Suggested questions -->
+    <div id="askSuggestions" style="padding:0 16px 10px;display:flex;flex-wrap:wrap;gap:7px"></div>
+    <!-- Input -->
+    <div style="padding:14px 16px;border-top:1px solid rgba(255,255,255,.07);flex-shrink:0;display:flex;gap:10px;align-items:flex-end">
+      <textarea id="askInput" placeholder="Ask anything about HYTRIX…" rows="1" onkeydown="askKeydown(event)" oninput="autoResizeAsk(this)" style="flex:1;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:11px 14px;color:var(--text);font:inherit;font-size:14px;outline:none;resize:none;max-height:100px;line-height:1.5;transition:border-color .2s" onfocus="this.style.borderColor='rgba(0,229,192,.5)'" onblur="this.style.borderColor='rgba(255,255,255,.1)'"></textarea>
+      <button onclick="sendAskMessage()" id="askSendBtn" style="width:40px;height:40px;border-radius:50%;background:var(--grad2);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px;transition:all .2s;opacity:.5" disabled>↑</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ASK US ANYTHING CHAT
+let askHistory = [];
+
+const askSystemPrompt = `You are a knowledgeable, friendly AI assistant for HYTRIX, a premium digital agency. Answer visitor questions about the agency naturally and helpfully.
+
+ABOUT HYTRIX:
+- Services: Brand Identity, Web Development, UI/UX Design, Digital Marketing, Mobile Apps, SEO, Motion Design
+- Pricing: Starter from ₹3,999/project, Standard ₹35,000/project, Enterprise custom
+- Timeline: Landing page 1–2 weeks; full brand + website 6–10 weeks; complex apps 3–6 months
+- Process: Discovery → Strategy → Design → Development → Launch & Support
+- Revision policy: 2 rounds (Starter), unlimited (Standard/Enterprise)
+- Tech stack: React, Next.js, Vue, Node.js, Python, React Native and more
+- Payment: 50% upfront, 50% on delivery; monthly retainers billed in advance; accepts bank transfer, credit card, crypto
+- Post-launch: Monthly retainer packages for maintenance, updates, and ongoing work
+- Contact: hytrixweb@gmail.com | +91 6380319717 | Studio in Tamil Nadu, India
+- Response time: Within 24 hours
+
+RULES:
+- Keep replies concise (3–5 sentences max) and conversational. Use occasional emojis.
+- If asked about starting a project or getting a quote, encourage them to click "Start a Project" or email hytrixweb@gmail.com.
+- Never make up specific client names, case studies, or invented statistics. Use what's provided above.
+- Be warm, confident, and professional — like a knowledgeable team member, not a robot.`;
+
+const askSuggestedQuestions = [
+  "What services do you offer?",
+  "How much does a website cost?",
+  "How long does a project take?",
+  "What's your design process?",
+  "Do you offer ongoing support?"
+];
+
+function openAskChat() {
+  document.getElementById('askChatModal').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+  if (askHistory.length === 0) {
+    setTimeout(() => {
+      addAskBubble("Hey! 👋 I'm the HYTRIX AI assistant. Ask me anything about our services, pricing, process, or anything else — I'm here to help!", 'bot');
+      askHistory.push({ role: 'assistant', content: "Hey! 👋 I'm the HYTRIX AI assistant. Ask me anything about our services, pricing, process, or anything else — I'm here to help!" });
+      renderAskSuggestions();
+    }, 350);
+  }
+}
+
+function closeAskChat() {
+  document.getElementById('askChatModal').style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+document.getElementById('askChatModal').addEventListener('click', function(e) {
+  if (e.target === this) closeAskChat();
+});
+
+function addAskBubble(text, role) {
+  const msgs = document.getElementById('askMessages');
+  const div = document.createElement('div');
+  div.className = 'chat-bubble ' + role;
+  // teal tint for bot in ask chat
+  if (role === 'bot') {
+    div.style.cssText = 'background:rgba(0,229,192,.07);border:1px solid rgba(0,229,192,.15);color:var(--text);border-bottom-left-radius:4px;align-self:flex-start;max-width:82%;padding:11px 15px;border-radius:16px;font-size:14px;line-height:1.6;animation:bubbleIn .25s ease';
+  }
+  div.innerHTML = text.replace(/\n/g, '<br>');
+  msgs.appendChild(div);
+  msgs.scrollTop = msgs.scrollHeight;
+  return div;
+}
+
+function renderAskSuggestions() {
+  const wrap = document.getElementById('askSuggestions');
+  wrap.innerHTML = '';
+  askSuggestedQuestions.forEach(q => {
+    const btn = document.createElement('button');
+    btn.className = 'chat-quick-btn';
+    btn.style.cssText = 'padding:6px 13px;border-radius:100px;border:1px solid rgba(0,229,192,.3);background:rgba(0,229,192,.08);color:#00e5c0;font-size:12px;cursor:pointer;transition:all .2s;font-family:inherit';
+    btn.textContent = q;
+    btn.onmouseover = () => { btn.style.background = 'rgba(0,229,192,.2)'; btn.style.transform = 'translateY(-1px)'; };
+    btn.onmouseout = () => { btn.style.background = 'rgba(0,229,192,.08)'; btn.style.transform = ''; };
+    btn.onclick = () => {
+      wrap.innerHTML = '';
+      addAskBubble(q, 'user');
+      askHistory.push({ role: 'user', content: q });
+      getAskReply();
+    };
+    wrap.appendChild(btn);
+  });
+}
+
+async function getAskReply() {
+  const msgs = document.getElementById('askMessages');
+  const typing = document.createElement('div');
+  typing.style.cssText = 'background:rgba(0,229,192,.07);border:1px solid rgba(0,229,192,.15);max-width:82%;padding:14px 18px;border-radius:16px;border-bottom-left-radius:4px;align-self:flex-start;display:flex;gap:5px;align-items:center;animation:bubbleIn .25s ease';
+  typing.innerHTML = '<div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div>';
+  msgs.appendChild(typing);
+  msgs.scrollTop = msgs.scrollHeight;
+
+  try {
+    const res = await fetch(PROXY_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: 'anthropic/claude-sonnet-4',
+        max_tokens: 1000,
+        messages: [{ role: 'system', content: askSystemPrompt }, ...askHistory]
+      })
+    });
+    const data = await res.json();
+    const reply = data.choices[0].message.content.trim();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    typing.remove();
+    addAskBubble(reply, 'bot');
+    askHistory.push({ role: 'assistant', content: reply });
+    // Clear suggestions after first real exchange
+    document.getElementById('askSuggestions').innerHTML = '';
+  } catch(err) {
+    typing.remove();
+    addAskBubble("Hmm, something went wrong on my end. Feel free to email us at hytrixweb@gmail.com and we'll get right back to you! 🙏", 'bot');
+  }
+}
+
+function sendAskMessage() {
+  const input = document.getElementById('askInput');
+  const text = input.value.trim();
+  if (!text) return;
+  input.value = '';
+  autoResizeAsk(input);
+  document.getElementById('askSendBtn').disabled = true;
+  document.getElementById('askSendBtn').style.opacity = '.5';
+  document.getElementById('askSuggestions').innerHTML = '';
+  addAskBubble(text, 'user');
+  askHistory.push({ role: 'user', content: text });
+  getAskReply().then(() => {
+    document.getElementById('askSendBtn').disabled = false;
+    document.getElementById('askSendBtn').style.opacity = document.getElementById('askInput').value.trim() ? '1' : '.5';
+  });
+}
+
+function askKeydown(e) {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendAskMessage(); }
+}
+
+function autoResizeAsk(el) {
+  el.style.height = 'auto';
+  el.style.height = Math.min(el.scrollHeight, 100) + 'px';
+  const btn = document.getElementById('askSendBtn');
+  btn.disabled = !el.value.trim();
+  btn.style.opacity = el.value.trim() ? '1' : '.5';
+}
+</script>
+
+<!-- LEGAL MODAL -->
+<div id="legalModal" style="display:none;position:fixed;inset:0;z-index:9400;background:rgba(0,0,0,.88);backdrop-filter:blur(12px);align-items:center;justify-content:center;padding:20px" onclick="if(event.target===this)closeLegal()">
+  <div style="background:#0d1018;border:1px solid rgba(255,255,255,.1);border-radius:24px;width:100%;max-width:600px;max-height:80vh;display:flex;flex-direction:column;animation:modalIn .3s cubic-bezier(.34,1.56,.64,1);overflow:hidden">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px;border-bottom:1px solid rgba(255,255,255,.07);flex-shrink:0">
+      <div style="font-family:var(--font-display);font-size:16px;font-weight:700" id="legalTitle"></div>
+      <button onclick="closeLegal()" style="width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:var(--text2);font-size:16px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s" onmouseover="this.style.background='rgba(255,107,107,.2)';this.style.color='#ff6b6b'" onmouseout="this.style.background='rgba(255,255,255,.07)';this.style.color='var(--text2)'">✕</button>
+    </div>
+    <div id="legalBody" style="overflow-y:auto;padding:28px;font-size:14px;color:var(--text2);line-height:1.8"></div>
+  </div>
+</div>
+
+<script>
+const legalContent = {
+  privacy: {
+    title: 'Privacy Policy',
+    body: `<p style="color:var(--text3);font-size:12px;margin-bottom:20px">Last updated: January 2025</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">Information We Collect</h4>
+    <p style="margin-bottom:16px">We collect information you provide directly to us, such as your name, email address, company name, and project details when you contact us or use our services.</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">How We Use Your Information</h4>
+    <p style="margin-bottom:16px">We use the information we collect to provide, maintain, and improve our services, respond to your inquiries, send you technical notices and support messages, and communicate with you about products, services, and events.</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">Information Sharing</h4>
+    <p style="margin-bottom:16px">We do not sell, trade, or otherwise transfer your personally identifiable information to outside parties. We may share your information with trusted third parties who assist us in operating our website and conducting our business, so long as those parties agree to keep this information confidential.</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">Contact Us</h4>
+    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:hytrixweb@gmail.com" style="color:var(--accent)">hytrixweb@gmail.com</a>.</p>`
+  },
+  terms: {
+    title: 'Terms of Service',
+    body: `<p style="color:var(--text3);font-size:12px;margin-bottom:20px">Last updated: January 2025</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">Acceptance of Terms</h4>
+    <p style="margin-bottom:16px">By accessing and using HYTRIX's services, you accept and agree to be bound by the terms and provisions of this agreement.</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">Services</h4>
+    <p style="margin-bottom:16px">HYTRIX provides digital agency services including branding, web development, UI/UX design, and digital marketing. All project details, deliverables, and timelines are agreed upon in individual project contracts.</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">Payment Terms</h4>
+    <p style="margin-bottom:16px">Payment terms are outlined in each project agreement. Standard terms require 50% upfront and 50% upon delivery. Retainer services are billed monthly in advance. Late payments may incur additional charges.</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">Intellectual Property</h4>
+    <p style="margin-bottom:16px">Upon full payment, clients receive full ownership of all custom work created for their project. HYTRIX retains the right to showcase work in our portfolio unless otherwise agreed in writing.</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">Contact</h4>
+    <p>Questions about our terms? Email <a href="mailto:hytrixweb@gmail.com" style="color:var(--accent)">hytrixweb@gmail.com</a>.</p>`
+  },
+  cookies: {
+    title: 'Cookie Policy',
+    body: `<p style="color:var(--text3);font-size:12px;margin-bottom:20px">Last updated: January 2025</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">What Are Cookies</h4>
+    <p style="margin-bottom:16px">Cookies are small text files that are placed on your computer or mobile device when you visit a website. They are widely used to make websites work, or work more efficiently, as well as to provide information to the owners of the site.</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">How We Use Cookies</h4>
+    <p style="margin-bottom:16px">We use cookies to understand how visitors interact with our website, remember your preferences, and improve your experience. We use essential cookies (required for the site to function) and analytics cookies (to understand usage patterns).</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">Managing Cookies</h4>
+    <p style="margin-bottom:16px">You can control and manage cookies through your browser settings. Please note that disabling certain cookies may affect the functionality of our website.</p>
+    <h4 style="color:var(--text);font-family:var(--font-display);margin-bottom:8px">Contact</h4>
+    <p>Questions? Reach us at <a href="mailto:hytrixweb@gmail.com" style="color:var(--accent)">hytrixweb@gmail.com</a>.</p>`
+  }
+};
+
+function showLegal(type) {
+  const content = legalContent[type];
+  document.getElementById('legalTitle').textContent = content.title;
+  document.getElementById('legalBody').innerHTML = content.body;
+  document.getElementById('legalModal').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLegal() {
+  document.getElementById('legalModal').style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+// Escape closes all modals
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    closeLegal();
+    closeAskChat();
+    closeProjectChat();
+    closeDemo();
+    closeWorkShowcase();
+  }
+});
+</script>
+
+</body>
+</html>
